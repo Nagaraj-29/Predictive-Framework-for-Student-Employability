@@ -1,0 +1,8 @@
+{
+  "name": "PlacePredict ML",
+  "description": "Student Placement Prediction and Career Recommendation System powered by machine learning evaluation pipelines and cohort analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

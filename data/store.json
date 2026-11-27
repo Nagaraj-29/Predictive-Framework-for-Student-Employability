@@ -1,0 +1,3739 @@
+{
+  "users": {
+    "admin_placement_officer": {
+      "uid": "admin_placement_officer",
+      "fullName": "Placement Cell Officer",
+      "email": "admin@placement.edu",
+      "passwordHash": "cb3d038acd71cb525bb9da76f118b7ef:5ddf656107c27d63500fb6ba52320391b375c573eead5cd00698ec8023f8266cf3d13026bfbc11d96e1eb92dd2a68f46b77889c457d916232aa37e6b5f6e2738",
+      "role": "admin",
+      "tokenVersion": 1,
+      "createdAt": "2026-11-16T15:57:13.186Z",
+      "updatedAt": "2026-11-16T15:57:13.186Z",
+      "lastLoginAt": "2026-11-27T15:36:45.191Z"
+    },
+    "student_1_283a22": {
+      "uid": "student_1_283a22",
+      "fullName": "Aarav Sharma",
+      "email": "aarav.sharma@student.edu",
+      "passwordHash": "32d459c7a91ff11f1dbe1ef3c96572e8:438dca578ce70d518a77350e878d89878e727a251b59138919d7e945803b398ff02eb37689c0732cc32cb35af326ed9dbe1c1c415c73ccbf9d3652f68eb3acef",
+      "role": "student",
+      "tokenVersion": 1,
+      "createdAt": "2026-11-12T03:57:13.305Z",
+      "updatedAt": "2026-11-16T15:57:16.270Z",
+      "lastLoginAt": "2026-11-16T15:57:16.250Z"
+    },
+    "student_2_5e6664": {
+      "uid": "student_2_5e6664",
+      "fullName": "Priya Nair",
+      "email": "priya.nair@student.edu",
+      "passwordHash": "32d459c7a91ff11f1dbe1ef3c96572e8:438dca578ce70d518a77350e878d89878e727a251b59138919d7e945803b398ff02eb37689c0732cc32cb35af326ed9dbe1c1c415c73ccbf9d3652f68eb3acef",
+      "role": "student",
+      "tokenVersion": 1,
+      "createdAt": "2026-11-12T09:57:13.306Z",
+      "updatedAt": "2026-11-12T09:57:13.306Z"
+    },
+    "student_3_edc01a": {
+      "uid": "student_3_edc01a",
+      "fullName": "Rohan Verma",
+      "email": "rohan.verma@student.edu",
+      "passwordHash": "32d459c7a91ff11f1dbe1ef3c96572e8:438dca578ce70d518a77350e878d89878e727a251b59138919d7e945803b398ff02eb37689c0732cc32cb35af326ed9dbe1c1c415c73ccbf9d3652f68eb3acef",
+      "role": "student",
+      "tokenVersion": 1,
+      "createdAt": "2026-11-12T15:57:13.306Z",
+      "updatedAt": "2026-11-12T15:57:13.306Z"
+    },
+    "student_4_20113e": {
+      "uid": "student_4_20113e",
+      "fullName": "Sneha Iyer",
+      "email": "sneha.iyer@student.edu",
+      "passwordHash": "32d459c7a91ff11f1dbe1ef3c96572e8:438dca578ce70d518a77350e878d89878e727a251b59138919d7e945803b398ff02eb37689c0732cc32cb35af326ed9dbe1c1c415c73ccbf9d3652f68eb3acef",
+      "role": "student",
+      "tokenVersion": 1,
+      "createdAt": "2026-11-12T21:57:13.306Z",
+      "updatedAt": "2026-11-12T21:57:13.306Z"
+    },
+    "student_5_cc7cd6": {
+      "uid": "student_5_cc7cd6",
+      "fullName": "Vikram Patel",
+      "email": "vikram.patel@student.edu",
+      "passwordHash": "32d459c7a91ff11f1dbe1ef3c96572e8:438dca578ce70d518a77350e878d89878e727a251b59138919d7e945803b398ff02eb37689c0732cc32cb35af326ed9dbe1c1c415c73ccbf9d3652f68eb3acef",
+      "role": "student",
+      "tokenVersion": 1,
+      "createdAt": "2026-11-13T03:57:13.306Z",
+      "updatedAt": "2026-11-13T03:57:13.306Z"
+    },
+    "student_6_20af58": {
+      "uid": "student_6_20af58",
+      "fullName": "Ananya Gupta",
+      "email": "ananya.gupta@student.edu",
+      "passwordHash": "32d459c7a91ff11f1dbe1ef3c96572e8:438dca578ce70d518a77350e878d89878e727a251b59138919d7e945803b398ff02eb37689c0732cc32cb35af326ed9dbe1c1c415c73ccbf9d3652f68eb3acef",
+      "role": "student",
+      "tokenVersion": 1,
+      "createdAt": "2026-11-13T09:57:13.306Z",
+      "updatedAt": "2026-11-13T09:57:13.306Z"
+    },
+    "student_7_fa93aa": {
+      "uid": "student_7_fa93aa",
+      "fullName": "Karthik Reddy",
+      "email": "karthik.reddy@student.edu",
+      "passwordHash": "32d459c7a91ff11f1dbe1ef3c96572e8:438dca578ce70d518a77350e878d89878e727a251b59138919d7e945803b398ff02eb37689c0732cc32cb35af326ed9dbe1c1c415c73ccbf9d3652f68eb3acef",
+      "role": "student",
+      "tokenVersion": 1,
+      "createdAt": "2026-11-13T15:57:13.306Z",
+      "updatedAt": "2026-11-13T15:57:13.306Z"
+    },
+    "student_8_036479": {
+      "uid": "student_8_036479",
+      "fullName": "Meera Krishnan",
+      "email": "meera.krishnan@student.edu",
+      "passwordHash": "32d459c7a91ff11f1dbe1ef3c96572e8:438dca578ce70d518a77350e878d89878e727a251b59138919d7e945803b398ff02eb37689c0732cc32cb35af326ed9dbe1c1c415c73ccbf9d3652f68eb3acef",
+      "role": "student",
+      "tokenVersion": 1,
+      "createdAt": "2026-11-13T21:57:13.306Z",
+      "updatedAt": "2026-11-13T21:57:13.306Z"
+    },
+    "student_9_35919c": {
+      "uid": "student_9_35919c",
+      "fullName": "Siddharth Joshi",
+      "email": "siddharth.joshi@student.edu",
+      "passwordHash": "32d459c7a91ff11f1dbe1ef3c96572e8:438dca578ce70d518a77350e878d89878e727a251b59138919d7e945803b398ff02eb37689c0732cc32cb35af326ed9dbe1c1c415c73ccbf9d3652f68eb3acef",
+      "role": "student",
+      "tokenVersion": 1,
+      "createdAt": "2026-11-14T03:57:13.306Z",
+      "updatedAt": "2026-11-14T03:57:13.306Z"
+    },
+    "student_10_278da6": {
+      "uid": "student_10_278da6",
+      "fullName": "Divya Menon",
+      "email": "divya.menon@student.edu",
+      "passwordHash": "32d459c7a91ff11f1dbe1ef3c96572e8:438dca578ce70d518a77350e878d89878e727a251b59138919d7e945803b398ff02eb37689c0732cc32cb35af326ed9dbe1c1c415c73ccbf9d3652f68eb3acef",
+      "role": "student",
+      "tokenVersion": 1,
+      "createdAt": "2026-11-14T09:57:13.307Z",
+      "updatedAt": "2026-11-14T09:57:13.307Z"
+    },
+    "student_11_7af57d": {
+      "uid": "student_11_7af57d",
+      "fullName": "Arjun Deshmukh",
+      "email": "arjun.deshmukh@student.edu",
+      "passwordHash": "32d459c7a91ff11f1dbe1ef3c96572e8:438dca578ce70d518a77350e878d89878e727a251b59138919d7e945803b398ff02eb37689c0732cc32cb35af326ed9dbe1c1c415c73ccbf9d3652f68eb3acef",
+      "role": "student",
+      "tokenVersion": 1,
+      "createdAt": "2026-11-14T15:57:13.307Z",
+      "updatedAt": "2026-11-14T15:57:13.307Z"
+    },
+    "student_12_e55fe1": {
+      "uid": "student_12_e55fe1",
+      "fullName": "Neha Kulkarni",
+      "email": "neha.kulkarni@student.edu",
+      "passwordHash": "32d459c7a91ff11f1dbe1ef3c96572e8:438dca578ce70d518a77350e878d89878e727a251b59138919d7e945803b398ff02eb37689c0732cc32cb35af326ed9dbe1c1c415c73ccbf9d3652f68eb3acef",
+      "role": "student",
+      "tokenVersion": 1,
+      "createdAt": "2026-11-14T21:57:13.307Z",
+      "updatedAt": "2026-11-14T21:57:13.307Z"
+    },
+    "student_13_cf8391": {
+      "uid": "student_13_cf8391",
+      "fullName": "Rahul Chatterjee",
+      "email": "rahul.chatterjee@student.edu",
+      "passwordHash": "32d459c7a91ff11f1dbe1ef3c96572e8:438dca578ce70d518a77350e878d89878e727a251b59138919d7e945803b398ff02eb37689c0732cc32cb35af326ed9dbe1c1c415c73ccbf9d3652f68eb3acef",
+      "role": "student",
+      "tokenVersion": 1,
+      "createdAt": "2026-11-15T03:57:13.307Z",
+      "updatedAt": "2026-11-15T03:57:13.307Z"
+    },
+    "student_14_f165e2": {
+      "uid": "student_14_f165e2",
+      "fullName": "Kavya Rao",
+      "email": "kavya.rao@student.edu",
+      "passwordHash": "32d459c7a91ff11f1dbe1ef3c96572e8:438dca578ce70d518a77350e878d89878e727a251b59138919d7e945803b398ff02eb37689c0732cc32cb35af326ed9dbe1c1c415c73ccbf9d3652f68eb3acef",
+      "role": "student",
+      "tokenVersion": 1,
+      "createdAt": "2026-11-15T09:57:13.307Z",
+      "updatedAt": "2026-11-15T09:57:13.307Z"
+    },
+    "student_15_e4c960": {
+      "uid": "student_15_e4c960",
+      "fullName": "Manish Tiwari",
+      "email": "manish.tiwari@student.edu",
+      "passwordHash": "32d459c7a91ff11f1dbe1ef3c96572e8:438dca578ce70d518a77350e878d89878e727a251b59138919d7e945803b398ff02eb37689c0732cc32cb35af326ed9dbe1c1c415c73ccbf9d3652f68eb3acef",
+      "role": "student",
+      "tokenVersion": 1,
+      "createdAt": "2026-11-15T15:57:13.307Z",
+      "updatedAt": "2026-11-15T15:57:13.307Z"
+    },
+    "student_16_57118c": {
+      "uid": "student_16_57118c",
+      "fullName": "Pooja Bansal",
+      "email": "pooja.bansal@student.edu",
+      "passwordHash": "32d459c7a91ff11f1dbe1ef3c96572e8:438dca578ce70d518a77350e878d89878e727a251b59138919d7e945803b398ff02eb37689c0732cc32cb35af326ed9dbe1c1c415c73ccbf9d3652f68eb3acef",
+      "role": "student",
+      "tokenVersion": 1,
+      "createdAt": "2026-11-15T21:57:13.307Z",
+      "updatedAt": "2026-11-15T21:57:13.307Z"
+    },
+    "student_17_8b726a": {
+      "uid": "student_17_8b726a",
+      "fullName": "Aditya Mishra",
+      "email": "aditya.mishra@student.edu",
+      "passwordHash": "32d459c7a91ff11f1dbe1ef3c96572e8:438dca578ce70d518a77350e878d89878e727a251b59138919d7e945803b398ff02eb37689c0732cc32cb35af326ed9dbe1c1c415c73ccbf9d3652f68eb3acef",
+      "role": "student",
+      "tokenVersion": 1,
+      "createdAt": "2026-11-16T03:57:13.307Z",
+      "updatedAt": "2026-11-16T03:57:13.307Z"
+    },
+    "student_18_6cc958": {
+      "uid": "student_18_6cc958",
+      "fullName": "Ishita Sengupta",
+      "email": "ishita.sengupta@student.edu",
+      "passwordHash": "32d459c7a91ff11f1dbe1ef3c96572e8:438dca578ce70d518a77350e878d89878e727a251b59138919d7e945803b398ff02eb37689c0732cc32cb35af326ed9dbe1c1c415c73ccbf9d3652f68eb3acef",
+      "role": "student",
+      "tokenVersion": 1,
+      "createdAt": "2026-11-16T09:57:13.307Z",
+      "updatedAt": "2026-11-16T09:57:13.307Z"
+    }
+  },
+  "studentProfiles": {
+    "student_1_283a22": {
+      "uid": "student_1_283a22",
+      "fullName": "Aarav Sharma",
+      "email": "aarav.sharma@student.edu",
+      "cgpa": 8.9,
+      "tenthPercentage": 91,
+      "twelfthPercentage": 88,
+      "attendancePercentage": 92,
+      "backlogs": 0,
+      "internships": 2,
+      "projects": 4,
+      "certifications": 3,
+      "programmingSkills": 9,
+      "sqlSkills": 8,
+      "technicalSkills": 9,
+      "communicationSkills": 8,
+      "aptitudeScore": 86,
+      "profileCompletion": 100,
+      "updatedAt": "2026-11-16T15:57:16.270Z",
+      "approvedAcademic": {
+        "cgpa": 8.9,
+        "tenthPercentage": 91,
+        "twelfthPercentage": 88,
+        "attendancePercentage": 92,
+        "backlogs": 0
+      },
+      "verificationStatus": "Approved",
+      "lastVerifiedBy": "Placement Cell Officer",
+      "lastVerifiedAt": "2026-11-16T15:57:16.270Z",
+      "primaryTargetRole": "Full Stack Developer",
+      "secondaryTargetRoles": []
+    },
+    "student_2_5e6664": {
+      "uid": "student_2_5e6664",
+      "fullName": "Priya Nair",
+      "email": "priya.nair@student.edu",
+      "cgpa": 8.4,
+      "tenthPercentage": 87,
+      "twelfthPercentage": 85,
+      "attendancePercentage": 89,
+      "backlogs": 0,
+      "internships": 1,
+      "projects": 3,
+      "certifications": 2,
+      "programmingSkills": 8,
+      "sqlSkills": 8,
+      "technicalSkills": 8,
+      "communicationSkills": 9,
+      "aptitudeScore": 80,
+      "profileCompletion": 100,
+      "updatedAt": "2026-11-12T09:57:13.306Z",
+      "approvedAcademic": {
+        "cgpa": 8.4,
+        "tenthPercentage": 87,
+        "twelfthPercentage": 85,
+        "attendancePercentage": 89,
+        "backlogs": 0
+      },
+      "verificationStatus": "Approved",
+      "lastVerifiedBy": "Placement Cell Officer",
+      "lastVerifiedAt": "2026-11-12T09:57:13.306Z",
+      "primaryTargetRole": "Data Analyst",
+      "secondaryTargetRoles": []
+    },
+    "student_3_edc01a": {
+      "uid": "student_3_edc01a",
+      "fullName": "Rohan Verma",
+      "email": "rohan.verma@student.edu",
+      "cgpa": 6.2,
+      "tenthPercentage": 68,
+      "twelfthPercentage": 65,
+      "attendancePercentage": 70,
+      "backlogs": 2,
+      "internships": 0,
+      "projects": 1,
+      "certifications": 0,
+      "programmingSkills": 4,
+      "sqlSkills": 4,
+      "technicalSkills": 5,
+      "communicationSkills": 5,
+      "aptitudeScore": 48,
+      "profileCompletion": 100,
+      "updatedAt": "2026-11-12T15:57:13.306Z",
+      "approvedAcademic": {
+        "cgpa": 6.2,
+        "tenthPercentage": 68,
+        "twelfthPercentage": 65,
+        "attendancePercentage": 70,
+        "backlogs": 2
+      },
+      "verificationStatus": "Approved",
+      "lastVerifiedBy": "Placement Cell Officer",
+      "lastVerifiedAt": "2026-11-12T15:57:13.306Z",
+      "primaryTargetRole": "Software Developer",
+      "secondaryTargetRoles": []
+    },
+    "student_4_20113e": {
+      "uid": "student_4_20113e",
+      "fullName": "Sneha Iyer",
+      "email": "sneha.iyer@student.edu",
+      "cgpa": 9.2,
+      "tenthPercentage": 94,
+      "twelfthPercentage": 92,
+      "attendancePercentage": 95,
+      "backlogs": 0,
+      "internships": 2,
+      "projects": 5,
+      "certifications": 4,
+      "programmingSkills": 9,
+      "sqlSkills": 9,
+      "technicalSkills": 9,
+      "communicationSkills": 8,
+      "aptitudeScore": 91,
+      "profileCompletion": 100,
+      "updatedAt": "2026-11-12T21:57:13.306Z",
+      "approvedAcademic": {
+        "cgpa": 9.2,
+        "tenthPercentage": 94,
+        "twelfthPercentage": 92,
+        "attendancePercentage": 95,
+        "backlogs": 0
+      },
+      "verificationStatus": "Approved",
+      "lastVerifiedBy": "Placement Cell Officer",
+      "lastVerifiedAt": "2026-11-12T21:57:13.306Z",
+      "primaryTargetRole": "Machine Learning Engineer",
+      "secondaryTargetRoles": []
+    },
+    "student_5_cc7cd6": {
+      "uid": "student_5_cc7cd6",
+      "fullName": "Vikram Patel",
+      "email": "vikram.patel@student.edu",
+      "cgpa": 7.3,
+      "tenthPercentage": 76,
+      "twelfthPercentage": 74,
+      "attendancePercentage": 82,
+      "backlogs": 0,
+      "internships": 1,
+      "projects": 2,
+      "certifications": 1,
+      "programmingSkills": 7,
+      "sqlSkills": 6,
+      "technicalSkills": 7,
+      "communicationSkills": 6,
+      "aptitudeScore": 68,
+      "profileCompletion": 100,
+      "updatedAt": "2026-11-13T03:57:13.306Z",
+      "approvedAcademic": {
+        "cgpa": 7.3,
+        "tenthPercentage": 76,
+        "twelfthPercentage": 74,
+        "attendancePercentage": 82,
+        "backlogs": 0
+      },
+      "verificationStatus": "Pending Admin Verification",
+      "lastVerifiedBy": "Placement Cell Officer",
+      "lastVerifiedAt": "2026-11-13T03:57:13.306Z",
+      "primaryTargetRole": "Backend Developer",
+      "secondaryTargetRoles": []
+    },
+    "student_6_20af58": {
+      "uid": "student_6_20af58",
+      "fullName": "Ananya Gupta",
+      "email": "ananya.gupta@student.edu",
+      "cgpa": 7.8,
+      "tenthPercentage": 82,
+      "twelfthPercentage": 79,
+      "attendancePercentage": 86,
+      "backlogs": 0,
+      "internships": 1,
+      "projects": 3,
+      "certifications": 2,
+      "programmingSkills": 7,
+      "sqlSkills": 8,
+      "technicalSkills": 7,
+      "communicationSkills": 8,
+      "aptitudeScore": 74,
+      "profileCompletion": 100,
+      "updatedAt": "2026-11-13T09:57:13.306Z",
+      "approvedAcademic": {
+        "cgpa": 7.8,
+        "tenthPercentage": 82,
+        "twelfthPercentage": 79,
+        "attendancePercentage": 86,
+        "backlogs": 0
+      },
+      "verificationStatus": "Approved",
+      "lastVerifiedBy": "Placement Cell Officer",
+      "lastVerifiedAt": "2026-11-13T09:57:13.306Z",
+      "primaryTargetRole": "Business Analyst",
+      "secondaryTargetRoles": []
+    },
+    "student_7_fa93aa": {
+      "uid": "student_7_fa93aa",
+      "fullName": "Karthik Reddy",
+      "email": "karthik.reddy@student.edu",
+      "cgpa": 6.7,
+      "tenthPercentage": 71,
+      "twelfthPercentage": 69,
+      "attendancePercentage": 76,
+      "backlogs": 1,
+      "internships": 0,
+      "projects": 2,
+      "certifications": 1,
+      "programmingSkills": 6,
+      "sqlSkills": 5,
+      "technicalSkills": 6,
+      "communicationSkills": 5,
+      "aptitudeScore": 56,
+      "profileCompletion": 100,
+      "updatedAt": "2026-11-13T15:57:13.306Z",
+      "approvedAcademic": {
+        "cgpa": 6.7,
+        "tenthPercentage": 71,
+        "twelfthPercentage": 69,
+        "attendancePercentage": 76,
+        "backlogs": 1
+      },
+      "verificationStatus": "Pending Admin Verification",
+      "lastVerifiedBy": "Placement Cell Officer",
+      "lastVerifiedAt": "2026-11-13T15:57:13.306Z",
+      "primaryTargetRole": "Java Developer",
+      "secondaryTargetRoles": []
+    },
+    "student_8_036479": {
+      "uid": "student_8_036479",
+      "fullName": "Meera Krishnan",
+      "email": "meera.krishnan@student.edu",
+      "cgpa": 8.1,
+      "tenthPercentage": 85,
+      "twelfthPercentage": 83,
+      "attendancePercentage": 90,
+      "backlogs": 0,
+      "internships": 1,
+      "projects": 3,
+      "certifications": 2,
+      "programmingSkills": 8,
+      "sqlSkills": 7,
+      "technicalSkills": 8,
+      "communicationSkills": 7,
+      "aptitudeScore": 78,
+      "profileCompletion": 100,
+      "updatedAt": "2026-11-13T21:57:13.306Z",
+      "approvedAcademic": {
+        "cgpa": 8.1,
+        "tenthPercentage": 85,
+        "twelfthPercentage": 83,
+        "attendancePercentage": 90,
+        "backlogs": 0
+      },
+      "verificationStatus": "Approved",
+      "lastVerifiedBy": "Placement Cell Officer",
+      "lastVerifiedAt": "2026-11-13T21:57:13.306Z",
+      "primaryTargetRole": "Data Scientist",
+      "secondaryTargetRoles": []
+    },
+    "student_9_35919c": {
+      "uid": "student_9_35919c",
+      "fullName": "Siddharth Joshi",
+      "email": "siddharth.joshi@student.edu",
+      "cgpa": 5.8,
+      "tenthPercentage": 62,
+      "twelfthPercentage": 60,
+      "attendancePercentage": 66,
+      "backlogs": 3,
+      "internships": 0,
+      "projects": 1,
+      "certifications": 0,
+      "programmingSkills": 4,
+      "sqlSkills": 3,
+      "technicalSkills": 4,
+      "communicationSkills": 5,
+      "aptitudeScore": 42,
+      "profileCompletion": 100,
+      "updatedAt": "2026-11-14T03:57:13.306Z",
+      "approvedAcademic": {
+        "cgpa": 5.8,
+        "tenthPercentage": 62,
+        "twelfthPercentage": 60,
+        "attendancePercentage": 66,
+        "backlogs": 3
+      },
+      "verificationStatus": "Approved",
+      "lastVerifiedBy": "Placement Cell Officer",
+      "lastVerifiedAt": "2026-11-14T03:57:13.306Z",
+      "primaryTargetRole": "Frontend Developer",
+      "secondaryTargetRoles": []
+    },
+    "student_10_278da6": {
+      "uid": "student_10_278da6",
+      "fullName": "Divya Menon",
+      "email": "divya.menon@student.edu",
+      "cgpa": 7.6,
+      "tenthPercentage": 79,
+      "twelfthPercentage": 77,
+      "attendancePercentage": 84,
+      "backlogs": 0,
+      "internships": 1,
+      "projects": 2,
+      "certifications": 2,
+      "programmingSkills": 7,
+      "sqlSkills": 7,
+      "technicalSkills": 7,
+      "communicationSkills": 8,
+      "aptitudeScore": 71,
+      "profileCompletion": 100,
+      "updatedAt": "2026-11-14T09:57:13.307Z",
+      "approvedAcademic": {
+        "cgpa": 7.6,
+        "tenthPercentage": 79,
+        "twelfthPercentage": 77,
+        "attendancePercentage": 84,
+        "backlogs": 0
+      },
+      "verificationStatus": "Approved",
+      "lastVerifiedBy": "Placement Cell Officer",
+      "lastVerifiedAt": "2026-11-14T09:57:13.307Z",
+      "primaryTargetRole": "Cloud Engineer",
+      "secondaryTargetRoles": []
+    },
+    "student_11_7af57d": {
+      "uid": "student_11_7af57d",
+      "fullName": "Arjun Deshmukh",
+      "email": "arjun.deshmukh@student.edu",
+      "cgpa": 7.1,
+      "tenthPercentage": 74,
+      "twelfthPercentage": 72,
+      "attendancePercentage": 79,
+      "backlogs": 0,
+      "internships": 0,
+      "projects": 2,
+      "certifications": 1,
+      "programmingSkills": 6,
+      "sqlSkills": 6,
+      "technicalSkills": 6,
+      "communicationSkills": 6,
+      "aptitudeScore": 63,
+      "profileCompletion": 100,
+      "updatedAt": "2026-11-14T15:57:13.307Z",
+      "approvedAcademic": {
+        "cgpa": 7.1,
+        "tenthPercentage": 74,
+        "twelfthPercentage": 72,
+        "attendancePercentage": 79,
+        "backlogs": 0
+      },
+      "verificationStatus": "Approved",
+      "lastVerifiedBy": "Placement Cell Officer",
+      "lastVerifiedAt": "2026-11-14T15:57:13.307Z",
+      "primaryTargetRole": "Python Developer",
+      "secondaryTargetRoles": []
+    },
+    "student_12_e55fe1": {
+      "uid": "student_12_e55fe1",
+      "fullName": "Neha Kulkarni",
+      "email": "neha.kulkarni@student.edu",
+      "cgpa": 8.6,
+      "tenthPercentage": 89,
+      "twelfthPercentage": 87,
+      "attendancePercentage": 91,
+      "backlogs": 0,
+      "internships": 2,
+      "projects": 4,
+      "certifications": 3,
+      "programmingSkills": 8,
+      "sqlSkills": 9,
+      "technicalSkills": 8,
+      "communicationSkills": 8,
+      "aptitudeScore": 84,
+      "profileCompletion": 100,
+      "updatedAt": "2026-11-14T21:57:13.307Z",
+      "approvedAcademic": {
+        "cgpa": 8.6,
+        "tenthPercentage": 89,
+        "twelfthPercentage": 87,
+        "attendancePercentage": 91,
+        "backlogs": 0
+      },
+      "verificationStatus": "Approved",
+      "lastVerifiedBy": "Placement Cell Officer",
+      "lastVerifiedAt": "2026-11-14T21:57:13.307Z",
+      "primaryTargetRole": "Database Administrator",
+      "secondaryTargetRoles": []
+    },
+    "student_13_cf8391": {
+      "uid": "student_13_cf8391",
+      "fullName": "Rahul Chatterjee",
+      "email": "rahul.chatterjee@student.edu",
+      "cgpa": 6.5,
+      "tenthPercentage": 70,
+      "twelfthPercentage": 67,
+      "attendancePercentage": 74,
+      "backlogs": 1,
+      "internships": 0,
+      "projects": 1,
+      "certifications": 1,
+      "programmingSkills": 5,
+      "sqlSkills": 5,
+      "technicalSkills": 5,
+      "communicationSkills": 6,
+      "aptitudeScore": 54,
+      "profileCompletion": 100,
+      "updatedAt": "2026-11-15T03:57:13.307Z",
+      "approvedAcademic": {
+        "cgpa": 6.5,
+        "tenthPercentage": 70,
+        "twelfthPercentage": 67,
+        "attendancePercentage": 74,
+        "backlogs": 1
+      },
+      "verificationStatus": "Rejected",
+      "lastVerifiedBy": "Placement Cell Officer",
+      "lastVerifiedAt": "2026-11-15T03:57:13.307Z",
+      "primaryTargetRole": "Application Developer",
+      "secondaryTargetRoles": [],
+      "lastAdminRemarks": "Submitted CGPA (7.2) does not match official marks card (6.5). Please resubmit with official semester grade."
+    },
+    "student_14_f165e2": {
+      "uid": "student_14_f165e2",
+      "fullName": "Kavya Rao",
+      "email": "kavya.rao@student.edu",
+      "cgpa": 7.9,
+      "tenthPercentage": 83,
+      "twelfthPercentage": 81,
+      "attendancePercentage": 87,
+      "backlogs": 0,
+      "internships": 1,
+      "projects": 3,
+      "certifications": 2,
+      "programmingSkills": 8,
+      "sqlSkills": 7,
+      "technicalSkills": 7,
+      "communicationSkills": 7,
+      "aptitudeScore": 76,
+      "profileCompletion": 100,
+      "updatedAt": "2026-11-15T09:57:13.307Z",
+      "approvedAcademic": {
+        "cgpa": 7.9,
+        "tenthPercentage": 83,
+        "twelfthPercentage": 81,
+        "attendancePercentage": 87,
+        "backlogs": 0
+      },
+      "verificationStatus": "Approved",
+      "lastVerifiedBy": "Placement Cell Officer",
+      "lastVerifiedAt": "2026-11-15T09:57:13.307Z",
+      "primaryTargetRole": "AI Engineer",
+      "secondaryTargetRoles": []
+    },
+    "student_15_e4c960": {
+      "uid": "student_15_e4c960",
+      "fullName": "Manish Tiwari",
+      "email": "manish.tiwari@student.edu",
+      "cgpa": 6.9,
+      "tenthPercentage": 72,
+      "twelfthPercentage": 70,
+      "attendancePercentage": 78,
+      "backlogs": 1,
+      "internships": 0,
+      "projects": 2,
+      "certifications": 1,
+      "programmingSkills": 6,
+      "sqlSkills": 6,
+      "technicalSkills": 6,
+      "communicationSkills": 6,
+      "aptitudeScore": 60,
+      "profileCompletion": 100,
+      "updatedAt": "2026-11-15T15:57:13.307Z",
+      "approvedAcademic": {
+        "cgpa": 6.9,
+        "tenthPercentage": 72,
+        "twelfthPercentage": 70,
+        "attendancePercentage": 78,
+        "backlogs": 1
+      },
+      "verificationStatus": "Approved",
+      "lastVerifiedBy": "Placement Cell Officer",
+      "lastVerifiedAt": "2026-11-15T15:57:13.307Z",
+      "primaryTargetRole": "Cybersecurity Analyst",
+      "secondaryTargetRoles": []
+    },
+    "student_16_57118c": {
+      "uid": "student_16_57118c",
+      "fullName": "Pooja Bansal",
+      "email": "pooja.bansal@student.edu",
+      "cgpa": 8.3,
+      "tenthPercentage": 86,
+      "twelfthPercentage": 84,
+      "attendancePercentage": 88,
+      "backlogs": 0,
+      "internships": 2,
+      "projects": 3,
+      "certifications": 3,
+      "programmingSkills": 8,
+      "sqlSkills": 8,
+      "technicalSkills": 8,
+      "communicationSkills": 9,
+      "aptitudeScore": 81,
+      "profileCompletion": 100,
+      "updatedAt": "2026-11-15T21:57:13.307Z",
+      "approvedAcademic": {
+        "cgpa": 8.3,
+        "tenthPercentage": 86,
+        "twelfthPercentage": 84,
+        "attendancePercentage": 88,
+        "backlogs": 0
+      },
+      "verificationStatus": "Approved",
+      "lastVerifiedBy": "Placement Cell Officer",
+      "lastVerifiedAt": "2026-11-15T21:57:13.307Z",
+      "primaryTargetRole": "Full Stack Developer",
+      "secondaryTargetRoles": []
+    },
+    "student_17_8b726a": {
+      "uid": "student_17_8b726a",
+      "fullName": "Aditya Mishra",
+      "email": "aditya.mishra@student.edu",
+      "cgpa": 6.1,
+      "tenthPercentage": 65,
+      "twelfthPercentage": 63,
+      "attendancePercentage": 71,
+      "backlogs": 2,
+      "internships": 0,
+      "projects": 1,
+      "certifications": 0,
+      "programmingSkills": 5,
+      "sqlSkills": 4,
+      "technicalSkills": 5,
+      "communicationSkills": 4,
+      "aptitudeScore": 49,
+      "profileCompletion": 100,
+      "updatedAt": "2026-11-16T03:57:13.307Z",
+      "approvedAcademic": {
+        "cgpa": 6.1,
+        "tenthPercentage": 65,
+        "twelfthPercentage": 63,
+        "attendancePercentage": 71,
+        "backlogs": 2
+      },
+      "verificationStatus": "Approved",
+      "lastVerifiedBy": "Placement Cell Officer",
+      "lastVerifiedAt": "2026-11-16T03:57:13.307Z",
+      "primaryTargetRole": "Software Developer",
+      "secondaryTargetRoles": []
+    },
+    "student_18_6cc958": {
+      "uid": "student_18_6cc958",
+      "fullName": "Ishita Sengupta",
+      "email": "ishita.sengupta@student.edu",
+      "cgpa": 8.7,
+      "tenthPercentage": 90,
+      "twelfthPercentage": 88,
+      "attendancePercentage": 93,
+      "backlogs": 0,
+      "internships": 2,
+      "projects": 4,
+      "certifications": 3,
+      "programmingSkills": 9,
+      "sqlSkills": 8,
+      "technicalSkills": 8,
+      "communicationSkills": 9,
+      "aptitudeScore": 85,
+      "profileCompletion": 100,
+      "updatedAt": "2026-11-16T09:57:13.307Z",
+      "approvedAcademic": {
+        "cgpa": 8.7,
+        "tenthPercentage": 90,
+        "twelfthPercentage": 88,
+        "attendancePercentage": 93,
+        "backlogs": 0
+      },
+      "verificationStatus": "Approved",
+      "lastVerifiedBy": "Placement Cell Officer",
+      "lastVerifiedAt": "2026-11-16T09:57:13.307Z",
+      "primaryTargetRole": "Data Scientist",
+      "secondaryTargetRoles": []
+    }
+  },
+  "predictions": [
+    {
+      "id": "pred_seed_1",
+      "uid": "student_1_283a22",
+      "studentName": "Aarav Sharma",
+      "studentEmail": "aarav.sharma@student.edu",
+      "inputFeatures": {
+        "cgpa": 8.9,
+        "tenthPercentage": 91,
+        "twelfthPercentage": 88,
+        "attendancePercentage": 92,
+        "backlogs": 0,
+        "internships": 2,
+        "projects": 4,
+        "certifications": 3,
+        "programmingSkills": 9,
+        "sqlSkills": 8,
+        "technicalSkills": 9,
+        "communicationSkills": 8,
+        "aptitudeScore": 86
+      },
+      "placementProbability": 99.5,
+      "predictedStatus": "Placed",
+      "riskLevel": "Low",
+      "modelUsed": "Logistic Regression",
+      "strengths": [
+        "Strong CGPA (8.9/10)",
+        "Zero active backlogs",
+        "Strong programming proficiency",
+        "Solid SQL & database querying skills",
+        "Good core technical knowledge",
+        "Effective communication skills"
+      ],
+      "weakSkills": [],
+      "improvementSuggestions": [
+        "For Full Stack Developer, prioritize: Frontend state architecture, REST APIs, database modeling, and end-to-end projects.",
+        "Maintain consistency and focus on company-specific mock interviews."
+      ],
+      "disclaimer": "Trained on 450 synthetically generated student records modeled on academic heuristics. Predictions are probabilistic decision-support estimates and do not guarantee real-world hiring outcomes. Role-specific employability (Full Stack Developer) combines this base ML score (60%) with a transparent competency-weighted rubric (40%) rather than claiming role-labeled ML accuracy, since the underlying training dataset does not include job-role labels.",
+      "createdAt": "2026-11-12T03:57:13.305Z",
+      "targetRole": "Full Stack Developer",
+      "baseMlProbability": 99.99,
+      "roleAlignmentScore": 99,
+      "readinessLevel": "High Readiness",
+      "roleSkillGaps": [
+        {
+          "skill": "Programming Skills",
+          "currentValue": 9,
+          "targetBenchmark": 7.5,
+          "unit": "/10",
+          "status": "Met"
+        },
+        {
+          "skill": "SQL & Databases",
+          "currentValue": 8,
+          "targetBenchmark": 7,
+          "unit": "/10",
+          "status": "Met"
+        },
+        {
+          "skill": "Core Technical Skills",
+          "currentValue": 9,
+          "targetBenchmark": 7.5,
+          "unit": "/10",
+          "status": "Met"
+        },
+        {
+          "skill": "Communication Skills",
+          "currentValue": 8,
+          "targetBenchmark": 6.5,
+          "unit": "/10",
+          "status": "Met"
+        },
+        {
+          "skill": "Aptitude Score",
+          "currentValue": 86,
+          "targetBenchmark": 65,
+          "unit": "%",
+          "status": "Met"
+        },
+        {
+          "skill": "Portfolio Projects",
+          "currentValue": 4,
+          "targetBenchmark": 3,
+          "unit": "",
+          "status": "Met"
+        },
+        {
+          "skill": "Internships",
+          "currentValue": 2,
+          "targetBenchmark": 1,
+          "unit": "",
+          "status": "Met"
+        },
+        {
+          "skill": "Verified CGPA",
+          "currentValue": 8.9,
+          "targetBenchmark": 6.8,
+          "unit": "/10",
+          "status": "Met"
+        }
+      ]
+    },
+    {
+      "id": "pred_seed_2",
+      "uid": "student_2_5e6664",
+      "studentName": "Priya Nair",
+      "studentEmail": "priya.nair@student.edu",
+      "inputFeatures": {
+        "cgpa": 8.4,
+        "tenthPercentage": 87,
+        "twelfthPercentage": 85,
+        "attendancePercentage": 89,
+        "backlogs": 0,
+        "internships": 1,
+        "projects": 3,
+        "certifications": 2,
+        "programmingSkills": 8,
+        "sqlSkills": 8,
+        "technicalSkills": 8,
+        "communicationSkills": 9,
+        "aptitudeScore": 80
+      },
+      "placementProbability": 97.4,
+      "predictedStatus": "Placed",
+      "riskLevel": "Low",
+      "modelUsed": "Logistic Regression",
+      "strengths": [
+        "Strong CGPA (8.4/10)",
+        "Zero active backlogs",
+        "Strong programming proficiency",
+        "Solid SQL & database querying skills",
+        "Good core technical knowledge",
+        "Effective communication skills"
+      ],
+      "weakSkills": [],
+      "improvementSuggestions": [
+        "For Data Analyst, prioritize: SQL joins and window functions, Excel pivot analysis, Python pandas, and business storytelling.",
+        "Maintain consistency and focus on company-specific mock interviews."
+      ],
+      "disclaimer": "Trained on 450 synthetically generated student records modeled on academic heuristics. Predictions are probabilistic decision-support estimates and do not guarantee real-world hiring outcomes. Role-specific employability (Data Analyst) combines this base ML score (60%) with a transparent competency-weighted rubric (40%) rather than claiming role-labeled ML accuracy, since the underlying training dataset does not include job-role labels.",
+      "createdAt": "2026-11-12T09:57:13.306Z",
+      "targetRole": "Data Analyst",
+      "baseMlProbability": 99.9,
+      "roleAlignmentScore": 93.64,
+      "readinessLevel": "High Readiness",
+      "roleSkillGaps": [
+        {
+          "skill": "Programming Skills",
+          "currentValue": 8,
+          "targetBenchmark": 6,
+          "unit": "/10",
+          "status": "Met"
+        },
+        {
+          "skill": "SQL & Databases",
+          "currentValue": 8,
+          "targetBenchmark": 8,
+          "unit": "/10",
+          "status": "Met"
+        },
+        {
+          "skill": "Core Technical Skills",
+          "currentValue": 8,
+          "targetBenchmark": 6.5,
+          "unit": "/10",
+          "status": "Met"
+        },
+        {
+          "skill": "Communication Skills",
+          "currentValue": 9,
+          "targetBenchmark": 7.5,
+          "unit": "/10",
+          "status": "Met"
+        },
+        {
+          "skill": "Aptitude Score",
+          "currentValue": 80,
+          "targetBenchmark": 72,
+          "unit": "%",
+          "status": "Met"
+        },
+        {
+          "skill": "Portfolio Projects",
+          "currentValue": 3,
+          "targetBenchmark": 2,
+          "unit": "",
+          "status": "Met"
+        },
+        {
+          "skill": "Internships",
+          "currentValue": 1,
+          "targetBenchmark": 1,
+          "unit": "",
+          "status": "Met"
+        },
+        {
+          "skill": "Verified CGPA",
+          "currentValue": 8.4,
+          "targetBenchmark": 7,
+          "unit": "/10",
+          "status": "Met"
+        }
+      ]
+    },
+    {
+      "id": "pred_seed_3",
+      "uid": "student_3_edc01a",
+      "studentName": "Rohan Verma",
+      "studentEmail": "rohan.verma@student.edu",
+      "inputFeatures": {
+        "cgpa": 6.2,
+        "tenthPercentage": 68,
+        "twelfthPercentage": 65,
+        "attendancePercentage": 70,
+        "backlogs": 2,
+        "internships": 0,
+        "projects": 1,
+        "certifications": 0,
+        "programmingSkills": 4,
+        "sqlSkills": 4,
+        "technicalSkills": 5,
+        "communicationSkills": 5,
+        "aptitudeScore": 48
+      },
+      "placementProbability": 12.52,
+      "predictedStatus": "Not Placed",
+      "riskLevel": "High",
+      "modelUsed": "Logistic Regression",
+      "strengths": [
+        "Baseline academic eligibility met; room for targeted skill growth"
+      ],
+      "weakSkills": [
+        "Academic CGPA below typical Tier-1 cutoff (6.5)",
+        "Active/history backlogs (2)",
+        "Programming & Data Structures",
+        "SQL & Database Management",
+        "Core CS Technical Concepts",
+        "Verbal & Interview Communication"
+      ],
+      "improvementSuggestions": [
+        "For Software Developer, prioritize: DSA, OOP design patterns, debugging, and core CS fundamentals.",
+        "Focus on improving semester grades to clear recruiter eligibility criteria.",
+        "Prioritize clearing all pending backlogs before placement drives begin.",
+        "Solve 2–3 DSA problems daily on LeetCode or HackerRank in Java, Python, or C++.",
+        "Practice SQL joins, aggregations, window functions, and schema design.",
+        "Revise OOPs, Operating Systems, DBMS, and Computer Networks fundamentals."
+      ],
+      "disclaimer": "Trained on 450 synthetically generated student records modeled on academic heuristics. Predictions are probabilistic decision-support estimates and do not guarantee real-world hiring outcomes. Role-specific employability (Software Developer) combines this base ML score (60%) with a transparent competency-weighted rubric (40%) rather than claiming role-labeled ML accuracy, since the underlying training dataset does not include job-role labels.",
+      "createdAt": "2026-11-12T15:57:13.306Z",
+      "targetRole": "Software Developer",
+      "baseMlProbability": 4.03,
+      "roleAlignmentScore": 25.26,
+      "readinessLevel": "Needs Preparation",
+      "roleSkillGaps": [
+        {
+          "skill": "Programming Skills",
+          "currentValue": 4,
+          "targetBenchmark": 7.5,
+          "unit": "/10",
+          "status": "Gap"
+        },
+        {
+          "skill": "SQL & Databases",
+          "currentValue": 4,
+          "targetBenchmark": 6,
+          "unit": "/10",
+          "status": "Gap"
+        },
+        {
+          "skill": "Core Technical Skills",
+          "currentValue": 5,
+          "targetBenchmark": 7,
+          "unit": "/10",
+          "status": "Gap"
+        },
+        {
+          "skill": "Communication Skills",
+          "currentValue": 5,
+          "targetBenchmark": 6.5,
+          "unit": "/10",
+          "status": "Gap"
+        },
+        {
+          "skill": "Aptitude Score",
+          "currentValue": 48,
+          "targetBenchmark": 70,
+          "unit": "%",
+          "status": "Gap"
+        },
+        {
+          "skill": "Portfolio Projects",
+          "currentValue": 1,
+          "targetBenchmark": 2,
+          "unit": "",
+          "status": "Gap"
+        },
+        {
+          "skill": "Internships",
+          "currentValue": 0,
+          "targetBenchmark": 1,
+          "unit": "",
+          "status": "Gap"
+        },
+        {
+          "skill": "Verified CGPA",
+          "currentValue": 6.2,
+          "targetBenchmark": 7,
+          "unit": "/10",
+          "status": "Close"
+        }
+      ]
+    },
+    {
+      "id": "pred_seed_4",
+      "uid": "student_4_20113e",
+      "studentName": "Sneha Iyer",
+      "studentEmail": "sneha.iyer@student.edu",
+      "inputFeatures": {
+        "cgpa": 9.2,
+        "tenthPercentage": 94,
+        "twelfthPercentage": 92,
+        "attendancePercentage": 95,
+        "backlogs": 0,
+        "internships": 2,
+        "projects": 5,
+        "certifications": 4,
+        "programmingSkills": 9,
+        "sqlSkills": 9,
+        "technicalSkills": 9,
+        "communicationSkills": 8,
+        "aptitudeScore": 91
+      },
+      "placementProbability": 99.14,
+      "predictedStatus": "Placed",
+      "riskLevel": "Low",
+      "modelUsed": "Logistic Regression",
+      "strengths": [
+        "Strong CGPA (9.2/10)",
+        "Zero active backlogs",
+        "Strong programming proficiency",
+        "Solid SQL & database querying skills",
+        "Good core technical knowledge",
+        "Effective communication skills"
+      ],
+      "weakSkills": [],
+      "improvementSuggestions": [
+        "For Machine Learning Engineer, prioritize: ML algorithms, cross-validation, ROC-AUC/F1 trade-offs, feature pipelines, and deployment.",
+        "Maintain consistency and focus on company-specific mock interviews."
+      ],
+      "disclaimer": "Trained on 450 synthetically generated student records modeled on academic heuristics. Predictions are probabilistic decision-support estimates and do not guarantee real-world hiring outcomes. Role-specific employability (Machine Learning Engineer) combines this base ML score (60%) with a transparent competency-weighted rubric (40%) rather than claiming role-labeled ML accuracy, since the underlying training dataset does not include job-role labels.",
+      "createdAt": "2026-11-12T21:57:13.306Z",
+      "targetRole": "Machine Learning Engineer",
+      "baseMlProbability": 100,
+      "roleAlignmentScore": 97.86,
+      "readinessLevel": "High Readiness",
+      "roleSkillGaps": [
+        {
+          "skill": "Programming Skills",
+          "currentValue": 9,
+          "targetBenchmark": 8,
+          "unit": "/10",
+          "status": "Met"
+        },
+        {
+          "skill": "SQL & Databases",
+          "currentValue": 9,
+          "targetBenchmark": 7,
+          "unit": "/10",
+          "status": "Met"
+        },
+        {
+          "skill": "Core Technical Skills",
+          "currentValue": 9,
+          "targetBenchmark": 8,
+          "unit": "/10",
+          "status": "Met"
+        },
+        {
+          "skill": "Communication Skills",
+          "currentValue": 8,
+          "targetBenchmark": 6.5,
+          "unit": "/10",
+          "status": "Met"
+        },
+        {
+          "skill": "Aptitude Score",
+          "currentValue": 91,
+          "targetBenchmark": 76,
+          "unit": "%",
+          "status": "Met"
+        },
+        {
+          "skill": "Portfolio Projects",
+          "currentValue": 5,
+          "targetBenchmark": 3,
+          "unit": "",
+          "status": "Met"
+        },
+        {
+          "skill": "Internships",
+          "currentValue": 2,
+          "targetBenchmark": 1,
+          "unit": "",
+          "status": "Met"
+        },
+        {
+          "skill": "Verified CGPA",
+          "currentValue": 9.2,
+          "targetBenchmark": 7.5,
+          "unit": "/10",
+          "status": "Met"
+        }
+      ]
+    },
+    {
+      "id": "pred_seed_5",
+      "uid": "student_5_cc7cd6",
+      "studentName": "Vikram Patel",
+      "studentEmail": "vikram.patel@student.edu",
+      "inputFeatures": {
+        "cgpa": 7.3,
+        "tenthPercentage": 76,
+        "twelfthPercentage": 74,
+        "attendancePercentage": 82,
+        "backlogs": 0,
+        "internships": 1,
+        "projects": 2,
+        "certifications": 1,
+        "programmingSkills": 7,
+        "sqlSkills": 6,
+        "technicalSkills": 7,
+        "communicationSkills": 6,
+        "aptitudeScore": 68
+      },
+      "placementProbability": 88.34,
+      "predictedStatus": "Placed",
+      "riskLevel": "Low",
+      "modelUsed": "Logistic Regression",
+      "strengths": [
+        "Zero active backlogs",
+        "Strong programming proficiency",
+        "Good core technical knowledge",
+        "Practical industry exposure (1 internship(s))",
+        "Good project portfolio (2 projects)",
+        "Backend Developer benchmark met: Communication Skills (6/10)"
+      ],
+      "weakSkills": [
+        "SQL & Databases below Backend Developer target (6/10 vs 8/10)"
+      ],
+      "improvementSuggestions": [
+        "For Backend Developer, prioritize: REST APIs, relational schema design, indexing, caching, and server concurrency.",
+        "Maintain consistency and focus on company-specific mock interviews."
+      ],
+      "disclaimer": "Trained on 450 synthetically generated student records modeled on academic heuristics. Predictions are probabilistic decision-support estimates and do not guarantee real-world hiring outcomes. Role-specific employability (Backend Developer) combines this base ML score (60%) with a transparent competency-weighted rubric (40%) rather than claiming role-labeled ML accuracy, since the underlying training dataset does not include job-role labels.",
+      "createdAt": "2026-11-13T03:57:13.306Z",
+      "targetRole": "Backend Developer",
+      "baseMlProbability": 95.97,
+      "roleAlignmentScore": 76.9,
+      "readinessLevel": "High Readiness",
+      "roleSkillGaps": [
+        {
+          "skill": "Programming Skills",
+          "currentValue": 7,
+          "targetBenchmark": 7.5,
+          "unit": "/10",
+          "status": "Close"
+        },
+        {
+          "skill": "SQL & Databases",
+          "currentValue": 6,
+          "targetBenchmark": 8,
+          "unit": "/10",
+          "status": "Gap"
+        },
+        {
+          "skill": "Core Technical Skills",
+          "currentValue": 7,
+          "targetBenchmark": 7.5,
+          "unit": "/10",
+          "status": "Close"
+        },
+        {
+          "skill": "Communication Skills",
+          "currentValue": 6,
+          "targetBenchmark": 6,
+          "unit": "/10",
+          "status": "Met"
+        },
+        {
+          "skill": "Aptitude Score",
+          "currentValue": 68,
+          "targetBenchmark": 68,
+          "unit": "%",
+          "status": "Met"
+        },
+        {
+          "skill": "Portfolio Projects",
+          "currentValue": 2,
+          "targetBenchmark": 2,
+          "unit": "",
+          "status": "Met"
+        },
+        {
+          "skill": "Internships",
+          "currentValue": 1,
+          "targetBenchmark": 1,
+          "unit": "",
+          "status": "Met"
+        },
+        {
+          "skill": "Verified CGPA",
+          "currentValue": 7.3,
+          "targetBenchmark": 7,
+          "unit": "/10",
+          "status": "Met"
+        }
+      ]
+    },
+    {
+      "id": "pred_seed_6",
+      "uid": "student_6_20af58",
+      "studentName": "Ananya Gupta",
+      "studentEmail": "ananya.gupta@student.edu",
+      "inputFeatures": {
+        "cgpa": 7.8,
+        "tenthPercentage": 82,
+        "twelfthPercentage": 79,
+        "attendancePercentage": 86,
+        "backlogs": 0,
+        "internships": 1,
+        "projects": 3,
+        "certifications": 2,
+        "programmingSkills": 7,
+        "sqlSkills": 8,
+        "technicalSkills": 7,
+        "communicationSkills": 8,
+        "aptitudeScore": 74
+      },
+      "placementProbability": 95.43,
+      "predictedStatus": "Placed",
+      "riskLevel": "Low",
+      "modelUsed": "Logistic Regression",
+      "strengths": [
+        "Strong CGPA (7.8/10)",
+        "Zero active backlogs",
+        "Strong programming proficiency",
+        "Solid SQL & database querying skills",
+        "Good core technical knowledge",
+        "Effective communication skills"
+      ],
+      "weakSkills": [],
+      "improvementSuggestions": [
+        "For Business Analyst, prioritize: Case study structuring, SQL reporting, stakeholder communication, and quantitative reasoning.",
+        "Maintain consistency and focus on company-specific mock interviews."
+      ],
+      "disclaimer": "Trained on 450 synthetically generated student records modeled on academic heuristics. Predictions are probabilistic decision-support estimates and do not guarantee real-world hiring outcomes. Role-specific employability (Business Analyst) combines this base ML score (60%) with a transparent competency-weighted rubric (40%) rather than claiming role-labeled ML accuracy, since the underlying training dataset does not include job-role labels.",
+      "createdAt": "2026-11-13T09:57:13.306Z",
+      "targetRole": "Business Analyst",
+      "baseMlProbability": 99.55,
+      "roleAlignmentScore": 89.26,
+      "readinessLevel": "High Readiness",
+      "roleSkillGaps": [
+        {
+          "skill": "Programming Skills",
+          "currentValue": 7,
+          "targetBenchmark": 5,
+          "unit": "/10",
+          "status": "Met"
+        },
+        {
+          "skill": "SQL & Databases",
+          "currentValue": 8,
+          "targetBenchmark": 7.5,
+          "unit": "/10",
+          "status": "Met"
+        },
+        {
+          "skill": "Core Technical Skills",
+          "currentValue": 7,
+          "targetBenchmark": 6,
+          "unit": "/10",
+          "status": "Met"
+        },
+        {
+          "skill": "Communication Skills",
+          "currentValue": 8,
+          "targetBenchmark": 8,
+          "unit": "/10",
+          "status": "Met"
+        },
+        {
+          "skill": "Aptitude Score",
+          "currentValue": 74,
+          "targetBenchmark": 74,
+          "unit": "%",
+          "status": "Met"
+        },
+        {
+          "skill": "Portfolio Projects",
+          "currentValue": 3,
+          "targetBenchmark": 2,
+          "unit": "",
+          "status": "Met"
+        },
+        {
+          "skill": "Internships",
+          "currentValue": 1,
+          "targetBenchmark": 1,
+          "unit": "",
+          "status": "Met"
+        },
+        {
+          "skill": "Verified CGPA",
+          "currentValue": 7.8,
+          "targetBenchmark": 7,
+          "unit": "/10",
+          "status": "Met"
+        }
+      ]
+    },
+    {
+      "id": "pred_seed_7",
+      "uid": "student_7_fa93aa",
+      "studentName": "Karthik Reddy",
+      "studentEmail": "karthik.reddy@student.edu",
+      "inputFeatures": {
+        "cgpa": 6.7,
+        "tenthPercentage": 71,
+        "twelfthPercentage": 69,
+        "attendancePercentage": 76,
+        "backlogs": 1,
+        "internships": 0,
+        "projects": 2,
+        "certifications": 1,
+        "programmingSkills": 6,
+        "sqlSkills": 5,
+        "technicalSkills": 6,
+        "communicationSkills": 5,
+        "aptitudeScore": 56
+      },
+      "placementProbability": 49.94,
+      "predictedStatus": "Not Placed",
+      "riskLevel": "Medium",
+      "modelUsed": "Logistic Regression",
+      "strengths": [
+        "Good project portfolio (2 projects)",
+        "Java Developer benchmark met: Portfolio Projects (2)"
+      ],
+      "weakSkills": [
+        "Active/history backlogs (1)",
+        "SQL & Database Management",
+        "Verbal & Interview Communication",
+        "Quantitative & Logical Aptitude",
+        "Lack of internship experience",
+        "SQL & Databases below Java Developer target (5/10 vs 7/10)"
+      ],
+      "improvementSuggestions": [
+        "For Java Developer, prioritize: Java Collections, OOP, exception handling, Spring Boot APIs, and SQL optimization.",
+        "Prioritize clearing all pending backlogs before placement drives begin.",
+        "Practice SQL joins, aggregations, window functions, and schema design.",
+        "Participate in mock interviews, group discussions, and technical explanations.",
+        "Practice timed aptitude tests covering quantitative, logical, and verbal sections.",
+        "Apply for software or analyst internships or contribute to structured open-source projects."
+      ],
+      "disclaimer": "Trained on 450 synthetically generated student records modeled on academic heuristics. Predictions are probabilistic decision-support estimates and do not guarantee real-world hiring outcomes. Role-specific employability (Java Developer) combines this base ML score (60%) with a transparent competency-weighted rubric (40%) rather than claiming role-labeled ML accuracy, since the underlying training dataset does not include job-role labels.",
+      "createdAt": "2026-11-13T15:57:13.306Z",
+      "targetRole": "Java Developer",
+      "baseMlProbability": 45.92,
+      "roleAlignmentScore": 55.97,
+      "readinessLevel": "Developing",
+      "roleSkillGaps": [
+        {
+          "skill": "Programming Skills",
+          "currentValue": 6,
+          "targetBenchmark": 7.5,
+          "unit": "/10",
+          "status": "Close"
+        },
+        {
+          "skill": "SQL & Databases",
+          "currentValue": 5,
+          "targetBenchmark": 7,
+          "unit": "/10",
+          "status": "Gap"
+        },
+        {
+          "skill": "Core Technical Skills",
+          "currentValue": 6,
+          "targetBenchmark": 7.5,
+          "unit": "/10",
+          "status": "Close"
+        },
+        {
+          "skill": "Communication Skills",
+          "currentValue": 5,
+          "targetBenchmark": 6.5,
+          "unit": "/10",
+          "status": "Gap"
+        },
+        {
+          "skill": "Aptitude Score",
+          "currentValue": 56,
+          "targetBenchmark": 68,
+          "unit": "%",
+          "status": "Close"
+        },
+        {
+          "skill": "Portfolio Projects",
+          "currentValue": 2,
+          "targetBenchmark": 2,
+          "unit": "",
+          "status": "Met"
+        },
+        {
+          "skill": "Internships",
+          "currentValue": 0,
+          "targetBenchmark": 1,
+          "unit": "",
+          "status": "Gap"
+        },
+        {
+          "skill": "Verified CGPA",
+          "currentValue": 6.7,
+          "targetBenchmark": 7,
+          "unit": "/10",
+          "status": "Close"
+        }
+      ]
+    },
+    {
+      "id": "pred_seed_8",
+      "uid": "student_8_036479",
+      "studentName": "Meera Krishnan",
+      "studentEmail": "meera.krishnan@student.edu",
+      "inputFeatures": {
+        "cgpa": 8.1,
+        "tenthPercentage": 85,
+        "twelfthPercentage": 83,
+        "attendancePercentage": 90,
+        "backlogs": 0,
+        "internships": 1,
+        "projects": 3,
+        "certifications": 2,
+        "programmingSkills": 8,
+        "sqlSkills": 7,
+        "technicalSkills": 8,
+        "communicationSkills": 7,
+        "aptitudeScore": 78
+      },
+      "placementProbability": 95.25,
+      "predictedStatus": "Placed",
+      "riskLevel": "Low",
+      "modelUsed": "Logistic Regression",
+      "strengths": [
+        "Strong CGPA (8.1/10)",
+        "Zero active backlogs",
+        "Strong programming proficiency",
+        "Solid SQL & database querying skills",
+        "Good core technical knowledge",
+        "Effective communication skills"
+      ],
+      "weakSkills": [],
+      "improvementSuggestions": [
+        "For Data Scientist, prioritize: Statistical inference, regression/classification modeling, Python data stack, and SQL.",
+        "Maintain consistency and focus on company-specific mock interviews."
+      ],
+      "disclaimer": "Trained on 450 synthetically generated student records modeled on academic heuristics. Predictions are probabilistic decision-support estimates and do not guarantee real-world hiring outcomes. Role-specific employability (Data Scientist) combines this base ML score (60%) with a transparent competency-weighted rubric (40%) rather than claiming role-labeled ML accuracy, since the underlying training dataset does not include job-role labels.",
+      "createdAt": "2026-11-13T21:57:13.306Z",
+      "targetRole": "Data Scientist",
+      "baseMlProbability": 99.73,
+      "roleAlignmentScore": 88.54,
+      "readinessLevel": "High Readiness",
+      "roleSkillGaps": [
+        {
+          "skill": "Programming Skills",
+          "currentValue": 8,
+          "targetBenchmark": 7.5,
+          "unit": "/10",
+          "status": "Met"
+        },
+        {
+          "skill": "SQL & Databases",
+          "currentValue": 7,
+          "targetBenchmark": 7.5,
+          "unit": "/10",
+          "status": "Close"
+        },
+        {
+          "skill": "Core Technical Skills",
+          "currentValue": 8,
+          "targetBenchmark": 7.5,
+          "unit": "/10",
+          "status": "Met"
+        },
+        {
+          "skill": "Communication Skills",
+          "currentValue": 7,
+          "targetBenchmark": 7,
+          "unit": "/10",
+          "status": "Met"
+        },
+        {
+          "skill": "Aptitude Score",
+          "currentValue": 78,
+          "targetBenchmark": 76,
+          "unit": "%",
+          "status": "Met"
+        },
+        {
+          "skill": "Portfolio Projects",
+          "currentValue": 3,
+          "targetBenchmark": 2,
+          "unit": "",
+          "status": "Met"
+        },
+        {
+          "skill": "Internships",
+          "currentValue": 1,
+          "targetBenchmark": 1,
+          "unit": "",
+          "status": "Met"
+        },
+        {
+          "skill": "Verified CGPA",
+          "currentValue": 8.1,
+          "targetBenchmark": 7.5,
+          "unit": "/10",
+          "status": "Met"
+        }
+      ]
+    },
+    {
+      "id": "pred_seed_9",
+      "uid": "student_9_35919c",
+      "studentName": "Siddharth Joshi",
+      "studentEmail": "siddharth.joshi@student.edu",
+      "inputFeatures": {
+        "cgpa": 5.8,
+        "tenthPercentage": 62,
+        "twelfthPercentage": 60,
+        "attendancePercentage": 66,
+        "backlogs": 3,
+        "internships": 0,
+        "projects": 1,
+        "certifications": 0,
+        "programmingSkills": 4,
+        "sqlSkills": 3,
+        "technicalSkills": 4,
+        "communicationSkills": 5,
+        "aptitudeScore": 42
+      },
+      "placementProbability": 4.37,
+      "predictedStatus": "Not Placed",
+      "riskLevel": "High",
+      "modelUsed": "Logistic Regression",
+      "strengths": [
+        "Baseline academic eligibility met; room for targeted skill growth"
+      ],
+      "weakSkills": [
+        "Academic CGPA below typical Tier-1 cutoff (6.5)",
+        "Active/history backlogs (3)",
+        "Programming & Data Structures",
+        "SQL & Database Management",
+        "Core CS Technical Concepts",
+        "Verbal & Interview Communication"
+      ],
+      "improvementSuggestions": [
+        "For Frontend Developer, prioritize: DOM manipulation, React hooks, responsive CSS layouts, and frontend performance.",
+        "Focus on improving semester grades to clear recruiter eligibility criteria.",
+        "Prioritize clearing all pending backlogs before placement drives begin.",
+        "Solve 2–3 DSA problems daily on LeetCode or HackerRank in Java, Python, or C++.",
+        "Practice SQL joins, aggregations, window functions, and schema design.",
+        "Revise OOPs, Operating Systems, DBMS, and Computer Networks fundamentals."
+      ],
+      "disclaimer": "Trained on 450 synthetically generated student records modeled on academic heuristics. Predictions are probabilistic decision-support estimates and do not guarantee real-world hiring outcomes. Role-specific employability (Frontend Developer) combines this base ML score (60%) with a transparent competency-weighted rubric (40%) rather than claiming role-labeled ML accuracy, since the underlying training dataset does not include job-role labels.",
+      "createdAt": "2026-11-14T03:57:13.306Z",
+      "targetRole": "Frontend Developer",
+      "baseMlProbability": 0.62,
+      "roleAlignmentScore": 10,
+      "readinessLevel": "Needs Preparation",
+      "roleSkillGaps": [
+        {
+          "skill": "Programming Skills",
+          "currentValue": 4,
+          "targetBenchmark": 7,
+          "unit": "/10",
+          "status": "Gap"
+        },
+        {
+          "skill": "SQL & Databases",
+          "currentValue": 3,
+          "targetBenchmark": 5,
+          "unit": "/10",
+          "status": "Gap"
+        },
+        {
+          "skill": "Core Technical Skills",
+          "currentValue": 4,
+          "targetBenchmark": 7,
+          "unit": "/10",
+          "status": "Gap"
+        },
+        {
+          "skill": "Communication Skills",
+          "currentValue": 5,
+          "targetBenchmark": 7,
+          "unit": "/10",
+          "status": "Gap"
+        },
+        {
+          "skill": "Aptitude Score",
+          "currentValue": 42,
+          "targetBenchmark": 62,
+          "unit": "%",
+          "status": "Gap"
+        },
+        {
+          "skill": "Portfolio Projects",
+          "currentValue": 1,
+          "targetBenchmark": 3,
+          "unit": "",
+          "status": "Gap"
+        },
+        {
+          "skill": "Internships",
+          "currentValue": 0,
+          "targetBenchmark": 1,
+          "unit": "",
+          "status": "Gap"
+        },
+        {
+          "skill": "Verified CGPA",
+          "currentValue": 5.8,
+          "targetBenchmark": 6.5,
+          "unit": "/10",
+          "status": "Close"
+        }
+      ]
+    },
+    {
+      "id": "pred_seed_10",
+      "uid": "student_10_278da6",
+      "studentName": "Divya Menon",
+      "studentEmail": "divya.menon@student.edu",
+      "inputFeatures": {
+        "cgpa": 7.6,
+        "tenthPercentage": 79,
+        "twelfthPercentage": 77,
+        "attendancePercentage": 84,
+        "backlogs": 0,
+        "internships": 1,
+        "projects": 2,
+        "certifications": 2,
+        "programmingSkills": 7,
+        "sqlSkills": 7,
+        "technicalSkills": 7,
+        "communicationSkills": 8,
+        "aptitudeScore": 71
+      },
+      "placementProbability": 93.35,
+      "predictedStatus": "Placed",
+      "riskLevel": "Low",
+      "modelUsed": "Logistic Regression",
+      "strengths": [
+        "Strong CGPA (7.6/10)",
+        "Zero active backlogs",
+        "Strong programming proficiency",
+        "Solid SQL & database querying skills",
+        "Good core technical knowledge",
+        "Effective communication skills"
+      ],
+      "weakSkills": [],
+      "improvementSuggestions": [
+        "For Cloud Engineer, prioritize: Linux CLI, networking fundamentals, containerization, IAM policies, and CI/CD automation.",
+        "Maintain consistency and focus on company-specific mock interviews."
+      ],
+      "disclaimer": "Trained on 450 synthetically generated student records modeled on academic heuristics. Predictions are probabilistic decision-support estimates and do not guarantee real-world hiring outcomes. Role-specific employability (Cloud Engineer) combines this base ML score (60%) with a transparent competency-weighted rubric (40%) rather than claiming role-labeled ML accuracy, since the underlying training dataset does not include job-role labels.",
+      "createdAt": "2026-11-14T09:57:13.307Z",
+      "targetRole": "Cloud Engineer",
+      "baseMlProbability": 98.83,
+      "roleAlignmentScore": 85.13,
+      "readinessLevel": "High Readiness",
+      "roleSkillGaps": [
+        {
+          "skill": "Programming Skills",
+          "currentValue": 7,
+          "targetBenchmark": 6.5,
+          "unit": "/10",
+          "status": "Met"
+        },
+        {
+          "skill": "SQL & Databases",
+          "currentValue": 7,
+          "targetBenchmark": 6,
+          "unit": "/10",
+          "status": "Met"
+        },
+        {
+          "skill": "Core Technical Skills",
+          "currentValue": 7,
+          "targetBenchmark": 8,
+          "unit": "/10",
+          "status": "Close"
+        },
+        {
+          "skill": "Communication Skills",
+          "currentValue": 8,
+          "targetBenchmark": 6.5,
+          "unit": "/10",
+          "status": "Met"
+        },
+        {
+          "skill": "Aptitude Score",
+          "currentValue": 71,
+          "targetBenchmark": 65,
+          "unit": "%",
+          "status": "Met"
+        },
+        {
+          "skill": "Portfolio Projects",
+          "currentValue": 2,
+          "targetBenchmark": 2,
+          "unit": "",
+          "status": "Met"
+        },
+        {
+          "skill": "Internships",
+          "currentValue": 1,
+          "targetBenchmark": 1,
+          "unit": "",
+          "status": "Met"
+        },
+        {
+          "skill": "Verified CGPA",
+          "currentValue": 7.6,
+          "targetBenchmark": 6.8,
+          "unit": "/10",
+          "status": "Met"
+        }
+      ]
+    },
+    {
+      "id": "pred_seed_11",
+      "uid": "student_11_7af57d",
+      "studentName": "Arjun Deshmukh",
+      "studentEmail": "arjun.deshmukh@student.edu",
+      "inputFeatures": {
+        "cgpa": 7.1,
+        "tenthPercentage": 74,
+        "twelfthPercentage": 72,
+        "attendancePercentage": 79,
+        "backlogs": 0,
+        "internships": 0,
+        "projects": 2,
+        "certifications": 1,
+        "programmingSkills": 6,
+        "sqlSkills": 6,
+        "technicalSkills": 6,
+        "communicationSkills": 6,
+        "aptitudeScore": 63
+      },
+      "placementProbability": 78.44,
+      "predictedStatus": "Placed",
+      "riskLevel": "Low",
+      "modelUsed": "Logistic Regression",
+      "strengths": [
+        "Zero active backlogs",
+        "Good project portfolio (2 projects)",
+        "Python Developer benchmark met: Communication Skills (6/10)",
+        "Python Developer benchmark met: Portfolio Projects (2)"
+      ],
+      "weakSkills": [
+        "Lack of internship experience",
+        "Internships below Python Developer target (0 vs 1)"
+      ],
+      "improvementSuggestions": [
+        "For Python Developer, prioritize: Python data structures, generators/decorators, REST APIs, and database integration.",
+        "Apply for software or analyst internships or contribute to structured open-source projects."
+      ],
+      "disclaimer": "Trained on 450 synthetically generated student records modeled on academic heuristics. Predictions are probabilistic decision-support estimates and do not guarantee real-world hiring outcomes. Role-specific employability (Python Developer) combines this base ML score (60%) with a transparent competency-weighted rubric (40%) rather than claiming role-labeled ML accuracy, since the underlying training dataset does not include job-role labels.",
+      "createdAt": "2026-11-14T15:57:13.307Z",
+      "targetRole": "Python Developer",
+      "baseMlProbability": 84.38,
+      "roleAlignmentScore": 69.54,
+      "readinessLevel": "Moderate Readiness",
+      "roleSkillGaps": [
+        {
+          "skill": "Programming Skills",
+          "currentValue": 6,
+          "targetBenchmark": 7.5,
+          "unit": "/10",
+          "status": "Close"
+        },
+        {
+          "skill": "SQL & Databases",
+          "currentValue": 6,
+          "targetBenchmark": 7,
+          "unit": "/10",
+          "status": "Close"
+        },
+        {
+          "skill": "Core Technical Skills",
+          "currentValue": 6,
+          "targetBenchmark": 7,
+          "unit": "/10",
+          "status": "Close"
+        },
+        {
+          "skill": "Communication Skills",
+          "currentValue": 6,
+          "targetBenchmark": 6,
+          "unit": "/10",
+          "status": "Met"
+        },
+        {
+          "skill": "Aptitude Score",
+          "currentValue": 63,
+          "targetBenchmark": 68,
+          "unit": "%",
+          "status": "Close"
+        },
+        {
+          "skill": "Portfolio Projects",
+          "currentValue": 2,
+          "targetBenchmark": 2,
+          "unit": "",
+          "status": "Met"
+        },
+        {
+          "skill": "Internships",
+          "currentValue": 0,
+          "targetBenchmark": 1,
+          "unit": "",
+          "status": "Gap"
+        },
+        {
+          "skill": "Verified CGPA",
+          "currentValue": 7.1,
+          "targetBenchmark": 6.8,
+          "unit": "/10",
+          "status": "Met"
+        }
+      ]
+    },
+    {
+      "id": "pred_seed_12",
+      "uid": "student_12_e55fe1",
+      "studentName": "Neha Kulkarni",
+      "studentEmail": "neha.kulkarni@student.edu",
+      "inputFeatures": {
+        "cgpa": 8.6,
+        "tenthPercentage": 89,
+        "twelfthPercentage": 87,
+        "attendancePercentage": 91,
+        "backlogs": 0,
+        "internships": 2,
+        "projects": 4,
+        "certifications": 3,
+        "programmingSkills": 8,
+        "sqlSkills": 9,
+        "technicalSkills": 8,
+        "communicationSkills": 8,
+        "aptitudeScore": 84
+      },
+      "placementProbability": 97.65,
+      "predictedStatus": "Placed",
+      "riskLevel": "Low",
+      "modelUsed": "Logistic Regression",
+      "strengths": [
+        "Strong CGPA (8.6/10)",
+        "Zero active backlogs",
+        "Strong programming proficiency",
+        "Solid SQL & database querying skills",
+        "Good core technical knowledge",
+        "Effective communication skills"
+      ],
+      "weakSkills": [],
+      "improvementSuggestions": [
+        "For Database Administrator, prioritize: Query execution plans, B-tree indexing, ACID transactions, normalization, and backup drills.",
+        "Maintain consistency and focus on company-specific mock interviews."
+      ],
+      "disclaimer": "Trained on 450 synthetically generated student records modeled on academic heuristics. Predictions are probabilistic decision-support estimates and do not guarantee real-world hiring outcomes. Role-specific employability (Database Administrator) combines this base ML score (60%) with a transparent competency-weighted rubric (40%) rather than claiming role-labeled ML accuracy, since the underlying training dataset does not include job-role labels.",
+      "createdAt": "2026-11-14T21:57:13.307Z",
+      "targetRole": "Database Administrator",
+      "baseMlProbability": 99.98,
+      "roleAlignmentScore": 94.16,
+      "readinessLevel": "High Readiness",
+      "roleSkillGaps": [
+        {
+          "skill": "Programming Skills",
+          "currentValue": 8,
+          "targetBenchmark": 6,
+          "unit": "/10",
+          "status": "Met"
+        },
+        {
+          "skill": "SQL & Databases",
+          "currentValue": 9,
+          "targetBenchmark": 8.5,
+          "unit": "/10",
+          "status": "Met"
+        },
+        {
+          "skill": "Core Technical Skills",
+          "currentValue": 8,
+          "targetBenchmark": 7.5,
+          "unit": "/10",
+          "status": "Met"
+        },
+        {
+          "skill": "Communication Skills",
+          "currentValue": 8,
+          "targetBenchmark": 6.5,
+          "unit": "/10",
+          "status": "Met"
+        },
+        {
+          "skill": "Aptitude Score",
+          "currentValue": 84,
+          "targetBenchmark": 68,
+          "unit": "%",
+          "status": "Met"
+        },
+        {
+          "skill": "Portfolio Projects",
+          "currentValue": 4,
+          "targetBenchmark": 2,
+          "unit": "",
+          "status": "Met"
+        },
+        {
+          "skill": "Internships",
+          "currentValue": 2,
+          "targetBenchmark": 1,
+          "unit": "",
+          "status": "Met"
+        },
+        {
+          "skill": "Verified CGPA",
+          "currentValue": 8.6,
+          "targetBenchmark": 7,
+          "unit": "/10",
+          "status": "Met"
+        }
+      ]
+    },
+    {
+      "id": "pred_seed_13",
+      "uid": "student_13_cf8391",
+      "studentName": "Rahul Chatterjee",
+      "studentEmail": "rahul.chatterjee@student.edu",
+      "inputFeatures": {
+        "cgpa": 6.5,
+        "tenthPercentage": 70,
+        "twelfthPercentage": 67,
+        "attendancePercentage": 74,
+        "backlogs": 1,
+        "internships": 0,
+        "projects": 1,
+        "certifications": 1,
+        "programmingSkills": 5,
+        "sqlSkills": 5,
+        "technicalSkills": 5,
+        "communicationSkills": 6,
+        "aptitudeScore": 54
+      },
+      "placementProbability": 31.06,
+      "predictedStatus": "Not Placed",
+      "riskLevel": "High",
+      "modelUsed": "Logistic Regression",
+      "strengths": [
+        "Baseline academic eligibility met; room for targeted skill growth"
+      ],
+      "weakSkills": [
+        "Active/history backlogs (1)",
+        "Programming & Data Structures",
+        "SQL & Database Management",
+        "Core CS Technical Concepts",
+        "Quantitative & Logical Aptitude",
+        "Lack of internship experience"
+      ],
+      "improvementSuggestions": [
+        "For Application Developer, prioritize: Component architecture, asynchronous state handling, API integration, and testing.",
+        "Prioritize clearing all pending backlogs before placement drives begin.",
+        "Solve 2–3 DSA problems daily on LeetCode or HackerRank in Java, Python, or C++.",
+        "Practice SQL joins, aggregations, window functions, and schema design.",
+        "Revise OOPs, Operating Systems, DBMS, and Computer Networks fundamentals.",
+        "Practice timed aptitude tests covering quantitative, logical, and verbal sections."
+      ],
+      "disclaimer": "Trained on 450 synthetically generated student records modeled on academic heuristics. Predictions are probabilistic decision-support estimates and do not guarantee real-world hiring outcomes. Role-specific employability (Application Developer) combines this base ML score (60%) with a transparent competency-weighted rubric (40%) rather than claiming role-labeled ML accuracy, since the underlying training dataset does not include job-role labels.",
+      "createdAt": "2026-11-15T03:57:13.307Z",
+      "targetRole": "Application Developer",
+      "baseMlProbability": 25.83,
+      "roleAlignmentScore": 38.9,
+      "readinessLevel": "Needs Preparation",
+      "roleSkillGaps": [
+        {
+          "skill": "Programming Skills",
+          "currentValue": 5,
+          "targetBenchmark": 7,
+          "unit": "/10",
+          "status": "Gap"
+        },
+        {
+          "skill": "SQL & Databases",
+          "currentValue": 5,
+          "targetBenchmark": 6,
+          "unit": "/10",
+          "status": "Close"
+        },
+        {
+          "skill": "Core Technical Skills",
+          "currentValue": 5,
+          "targetBenchmark": 7,
+          "unit": "/10",
+          "status": "Gap"
+        },
+        {
+          "skill": "Communication Skills",
+          "currentValue": 6,
+          "targetBenchmark": 7,
+          "unit": "/10",
+          "status": "Close"
+        },
+        {
+          "skill": "Aptitude Score",
+          "currentValue": 54,
+          "targetBenchmark": 65,
+          "unit": "%",
+          "status": "Close"
+        },
+        {
+          "skill": "Portfolio Projects",
+          "currentValue": 1,
+          "targetBenchmark": 2,
+          "unit": "",
+          "status": "Gap"
+        },
+        {
+          "skill": "Internships",
+          "currentValue": 0,
+          "targetBenchmark": 1,
+          "unit": "",
+          "status": "Gap"
+        },
+        {
+          "skill": "Verified CGPA",
+          "currentValue": 6.5,
+          "targetBenchmark": 6.8,
+          "unit": "/10",
+          "status": "Close"
+        }
+      ]
+    },
+    {
+      "id": "pred_seed_14",
+      "uid": "student_14_f165e2",
+      "studentName": "Kavya Rao",
+      "studentEmail": "kavya.rao@student.edu",
+      "inputFeatures": {
+        "cgpa": 7.9,
+        "tenthPercentage": 83,
+        "twelfthPercentage": 81,
+        "attendancePercentage": 87,
+        "backlogs": 0,
+        "internships": 1,
+        "projects": 3,
+        "certifications": 2,
+        "programmingSkills": 8,
+        "sqlSkills": 7,
+        "technicalSkills": 7,
+        "communicationSkills": 7,
+        "aptitudeScore": 76
+      },
+      "placementProbability": 93.08,
+      "predictedStatus": "Placed",
+      "riskLevel": "Low",
+      "modelUsed": "Logistic Regression",
+      "strengths": [
+        "Strong CGPA (7.9/10)",
+        "Zero active backlogs",
+        "Strong programming proficiency",
+        "Solid SQL & database querying skills",
+        "Good core technical knowledge",
+        "Effective communication skills"
+      ],
+      "weakSkills": [],
+      "improvementSuggestions": [
+        "For AI Engineer, prioritize: Prompt design, retrieval pipelines, structured JSON schemas, and full-stack AI integration.",
+        "Maintain consistency and focus on company-specific mock interviews."
+      ],
+      "disclaimer": "Trained on 450 synthetically generated student records modeled on academic heuristics. Predictions are probabilistic decision-support estimates and do not guarantee real-world hiring outcomes. Role-specific employability (AI Engineer) combines this base ML score (60%) with a transparent competency-weighted rubric (40%) rather than claiming role-labeled ML accuracy, since the underlying training dataset does not include job-role labels.",
+      "createdAt": "2026-11-15T09:57:13.307Z",
+      "targetRole": "AI Engineer",
+      "baseMlProbability": 99.53,
+      "roleAlignmentScore": 83.4,
+      "readinessLevel": "High Readiness",
+      "roleSkillGaps": [
+        {
+          "skill": "Programming Skills",
+          "currentValue": 8,
+          "targetBenchmark": 8,
+          "unit": "/10",
+          "status": "Met"
+        },
+        {
+          "skill": "SQL & Databases",
+          "currentValue": 7,
+          "targetBenchmark": 6.5,
+          "unit": "/10",
+          "status": "Met"
+        },
+        {
+          "skill": "Core Technical Skills",
+          "currentValue": 7,
+          "targetBenchmark": 8,
+          "unit": "/10",
+          "status": "Close"
+        },
+        {
+          "skill": "Communication Skills",
+          "currentValue": 7,
+          "targetBenchmark": 7,
+          "unit": "/10",
+          "status": "Met"
+        },
+        {
+          "skill": "Aptitude Score",
+          "currentValue": 76,
+          "targetBenchmark": 72,
+          "unit": "%",
+          "status": "Met"
+        },
+        {
+          "skill": "Portfolio Projects",
+          "currentValue": 3,
+          "targetBenchmark": 3,
+          "unit": "",
+          "status": "Met"
+        },
+        {
+          "skill": "Internships",
+          "currentValue": 1,
+          "targetBenchmark": 1,
+          "unit": "",
+          "status": "Met"
+        },
+        {
+          "skill": "Verified CGPA",
+          "currentValue": 7.9,
+          "targetBenchmark": 7.2,
+          "unit": "/10",
+          "status": "Met"
+        }
+      ]
+    },
+    {
+      "id": "pred_seed_15",
+      "uid": "student_15_e4c960",
+      "studentName": "Manish Tiwari",
+      "studentEmail": "manish.tiwari@student.edu",
+      "inputFeatures": {
+        "cgpa": 6.9,
+        "tenthPercentage": 72,
+        "twelfthPercentage": 70,
+        "attendancePercentage": 78,
+        "backlogs": 1,
+        "internships": 0,
+        "projects": 2,
+        "certifications": 1,
+        "programmingSkills": 6,
+        "sqlSkills": 6,
+        "technicalSkills": 6,
+        "communicationSkills": 6,
+        "aptitudeScore": 60
+      },
+      "placementProbability": 62.55,
+      "predictedStatus": "Placed",
+      "riskLevel": "Medium",
+      "modelUsed": "Logistic Regression",
+      "strengths": [
+        "Good project portfolio (2 projects)",
+        "Cybersecurity Analyst benchmark met: SQL & Databases (6/10)",
+        "Cybersecurity Analyst benchmark met: Portfolio Projects (2)"
+      ],
+      "weakSkills": [
+        "Active/history backlogs (1)",
+        "Lack of internship experience",
+        "Core Technical Skills below Cybersecurity Analyst target (6/10 vs 8/10)",
+        "Internships below Cybersecurity Analyst target (0 vs 1)"
+      ],
+      "improvementSuggestions": [
+        "For Cybersecurity Analyst, prioritize: OWASP vulnerabilities, network protocols, log analysis, authentication hardening, and scripting.",
+        "Prioritize clearing all pending backlogs before placement drives begin.",
+        "Apply for software or analyst internships or contribute to structured open-source projects."
+      ],
+      "disclaimer": "Trained on 450 synthetically generated student records modeled on academic heuristics. Predictions are probabilistic decision-support estimates and do not guarantee real-world hiring outcomes. Role-specific employability (Cybersecurity Analyst) combines this base ML score (60%) with a transparent competency-weighted rubric (40%) rather than claiming role-labeled ML accuracy, since the underlying training dataset does not include job-role labels.",
+      "createdAt": "2026-11-15T15:57:13.307Z",
+      "targetRole": "Cybersecurity Analyst",
+      "baseMlProbability": 65.58,
+      "roleAlignmentScore": 58,
+      "readinessLevel": "Moderate Readiness",
+      "roleSkillGaps": [
+        {
+          "skill": "Programming Skills",
+          "currentValue": 6,
+          "targetBenchmark": 6.5,
+          "unit": "/10",
+          "status": "Close"
+        },
+        {
+          "skill": "SQL & Databases",
+          "currentValue": 6,
+          "targetBenchmark": 6,
+          "unit": "/10",
+          "status": "Met"
+        },
+        {
+          "skill": "Core Technical Skills",
+          "currentValue": 6,
+          "targetBenchmark": 8,
+          "unit": "/10",
+          "status": "Gap"
+        },
+        {
+          "skill": "Communication Skills",
+          "currentValue": 6,
+          "targetBenchmark": 7,
+          "unit": "/10",
+          "status": "Close"
+        },
+        {
+          "skill": "Aptitude Score",
+          "currentValue": 60,
+          "targetBenchmark": 72,
+          "unit": "%",
+          "status": "Close"
+        },
+        {
+          "skill": "Portfolio Projects",
+          "currentValue": 2,
+          "targetBenchmark": 2,
+          "unit": "",
+          "status": "Met"
+        },
+        {
+          "skill": "Internships",
+          "currentValue": 0,
+          "targetBenchmark": 1,
+          "unit": "",
+          "status": "Gap"
+        },
+        {
+          "skill": "Verified CGPA",
+          "currentValue": 6.9,
+          "targetBenchmark": 7,
+          "unit": "/10",
+          "status": "Close"
+        }
+      ]
+    },
+    {
+      "id": "pred_seed_16",
+      "uid": "student_16_57118c",
+      "studentName": "Pooja Bansal",
+      "studentEmail": "pooja.bansal@student.edu",
+      "inputFeatures": {
+        "cgpa": 8.3,
+        "tenthPercentage": 86,
+        "twelfthPercentage": 84,
+        "attendancePercentage": 88,
+        "backlogs": 0,
+        "internships": 2,
+        "projects": 3,
+        "certifications": 3,
+        "programmingSkills": 8,
+        "sqlSkills": 8,
+        "technicalSkills": 8,
+        "communicationSkills": 9,
+        "aptitudeScore": 81
+      },
+      "placementProbability": 96.99,
+      "predictedStatus": "Placed",
+      "riskLevel": "Low",
+      "modelUsed": "Logistic Regression",
+      "strengths": [
+        "Strong CGPA (8.3/10)",
+        "Zero active backlogs",
+        "Strong programming proficiency",
+        "Solid SQL & database querying skills",
+        "Good core technical knowledge",
+        "Effective communication skills"
+      ],
+      "weakSkills": [],
+      "improvementSuggestions": [
+        "For Full Stack Developer, prioritize: Frontend state architecture, REST APIs, database modeling, and end-to-end projects.",
+        "Maintain consistency and focus on company-specific mock interviews."
+      ],
+      "disclaimer": "Trained on 450 synthetically generated student records modeled on academic heuristics. Predictions are probabilistic decision-support estimates and do not guarantee real-world hiring outcomes. Role-specific employability (Full Stack Developer) combines this base ML score (60%) with a transparent competency-weighted rubric (40%) rather than claiming role-labeled ML accuracy, since the underlying training dataset does not include job-role labels.",
+      "createdAt": "2026-11-15T21:57:13.307Z",
+      "targetRole": "Full Stack Developer",
+      "baseMlProbability": 99.95,
+      "roleAlignmentScore": 92.55,
+      "readinessLevel": "High Readiness",
+      "roleSkillGaps": [
+        {
+          "skill": "Programming Skills",
+          "currentValue": 8,
+          "targetBenchmark": 7.5,
+          "unit": "/10",
+          "status": "Met"
+        },
+        {
+          "skill": "SQL & Databases",
+          "currentValue": 8,
+          "targetBenchmark": 7,
+          "unit": "/10",
+          "status": "Met"
+        },
+        {
+          "skill": "Core Technical Skills",
+          "currentValue": 8,
+          "targetBenchmark": 7.5,
+          "unit": "/10",
+          "status": "Met"
+        },
+        {
+          "skill": "Communication Skills",
+          "currentValue": 9,
+          "targetBenchmark": 6.5,
+          "unit": "/10",
+          "status": "Met"
+        },
+        {
+          "skill": "Aptitude Score",
+          "currentValue": 81,
+          "targetBenchmark": 65,
+          "unit": "%",
+          "status": "Met"
+        },
+        {
+          "skill": "Portfolio Projects",
+          "currentValue": 3,
+          "targetBenchmark": 3,
+          "unit": "",
+          "status": "Met"
+        },
+        {
+          "skill": "Internships",
+          "currentValue": 2,
+          "targetBenchmark": 1,
+          "unit": "",
+          "status": "Met"
+        },
+        {
+          "skill": "Verified CGPA",
+          "currentValue": 8.3,
+          "targetBenchmark": 6.8,
+          "unit": "/10",
+          "status": "Met"
+        }
+      ]
+    },
+    {
+      "id": "pred_seed_17",
+      "uid": "student_17_8b726a",
+      "studentName": "Aditya Mishra",
+      "studentEmail": "aditya.mishra@student.edu",
+      "inputFeatures": {
+        "cgpa": 6.1,
+        "tenthPercentage": 65,
+        "twelfthPercentage": 63,
+        "attendancePercentage": 71,
+        "backlogs": 2,
+        "internships": 0,
+        "projects": 1,
+        "certifications": 0,
+        "programmingSkills": 5,
+        "sqlSkills": 4,
+        "technicalSkills": 5,
+        "communicationSkills": 4,
+        "aptitudeScore": 49
+      },
+      "placementProbability": 13.24,
+      "predictedStatus": "Not Placed",
+      "riskLevel": "High",
+      "modelUsed": "Logistic Regression",
+      "strengths": [
+        "Baseline academic eligibility met; room for targeted skill growth"
+      ],
+      "weakSkills": [
+        "Academic CGPA below typical Tier-1 cutoff (6.5)",
+        "Active/history backlogs (2)",
+        "Programming & Data Structures",
+        "SQL & Database Management",
+        "Core CS Technical Concepts",
+        "Verbal & Interview Communication"
+      ],
+      "improvementSuggestions": [
+        "For Software Developer, prioritize: DSA, OOP design patterns, debugging, and core CS fundamentals.",
+        "Focus on improving semester grades to clear recruiter eligibility criteria.",
+        "Prioritize clearing all pending backlogs before placement drives begin.",
+        "Solve 2–3 DSA problems daily on LeetCode or HackerRank in Java, Python, or C++.",
+        "Practice SQL joins, aggregations, window functions, and schema design.",
+        "Revise OOPs, Operating Systems, DBMS, and Computer Networks fundamentals."
+      ],
+      "disclaimer": "Trained on 450 synthetically generated student records modeled on academic heuristics. Predictions are probabilistic decision-support estimates and do not guarantee real-world hiring outcomes. Role-specific employability (Software Developer) combines this base ML score (60%) with a transparent competency-weighted rubric (40%) rather than claiming role-labeled ML accuracy, since the underlying training dataset does not include job-role labels.",
+      "createdAt": "2026-11-16T03:57:13.307Z",
+      "targetRole": "Software Developer",
+      "baseMlProbability": 3.73,
+      "roleAlignmentScore": 27.51,
+      "readinessLevel": "Needs Preparation",
+      "roleSkillGaps": [
+        {
+          "skill": "Programming Skills",
+          "currentValue": 5,
+          "targetBenchmark": 7.5,
+          "unit": "/10",
+          "status": "Gap"
+        },
+        {
+          "skill": "SQL & Databases",
+          "currentValue": 4,
+          "targetBenchmark": 6,
+          "unit": "/10",
+          "status": "Gap"
+        },
+        {
+          "skill": "Core Technical Skills",
+          "currentValue": 5,
+          "targetBenchmark": 7,
+          "unit": "/10",
+          "status": "Gap"
+        },
+        {
+          "skill": "Communication Skills",
+          "currentValue": 4,
+          "targetBenchmark": 6.5,
+          "unit": "/10",
+          "status": "Gap"
+        },
+        {
+          "skill": "Aptitude Score",
+          "currentValue": 49,
+          "targetBenchmark": 70,
+          "unit": "%",
+          "status": "Gap"
+        },
+        {
+          "skill": "Portfolio Projects",
+          "currentValue": 1,
+          "targetBenchmark": 2,
+          "unit": "",
+          "status": "Gap"
+        },
+        {
+          "skill": "Internships",
+          "currentValue": 0,
+          "targetBenchmark": 1,
+          "unit": "",
+          "status": "Gap"
+        },
+        {
+          "skill": "Verified CGPA",
+          "currentValue": 6.1,
+          "targetBenchmark": 7,
+          "unit": "/10",
+          "status": "Close"
+        }
+      ]
+    },
+    {
+      "id": "pred_seed_18",
+      "uid": "student_18_6cc958",
+      "studentName": "Ishita Sengupta",
+      "studentEmail": "ishita.sengupta@student.edu",
+      "inputFeatures": {
+        "cgpa": 8.7,
+        "tenthPercentage": 90,
+        "twelfthPercentage": 88,
+        "attendancePercentage": 93,
+        "backlogs": 0,
+        "internships": 2,
+        "projects": 4,
+        "certifications": 3,
+        "programmingSkills": 9,
+        "sqlSkills": 8,
+        "technicalSkills": 8,
+        "communicationSkills": 9,
+        "aptitudeScore": 85
+      },
+      "placementProbability": 98.31,
+      "predictedStatus": "Placed",
+      "riskLevel": "Low",
+      "modelUsed": "Logistic Regression",
+      "strengths": [
+        "Strong CGPA (8.7/10)",
+        "Zero active backlogs",
+        "Strong programming proficiency",
+        "Solid SQL & database querying skills",
+        "Good core technical knowledge",
+        "Effective communication skills"
+      ],
+      "weakSkills": [],
+      "improvementSuggestions": [
+        "For Data Scientist, prioritize: Statistical inference, regression/classification modeling, Python data stack, and SQL.",
+        "Maintain consistency and focus on company-specific mock interviews."
+      ],
+      "disclaimer": "Trained on 450 synthetically generated student records modeled on academic heuristics. Predictions are probabilistic decision-support estimates and do not guarantee real-world hiring outcomes. Role-specific employability (Data Scientist) combines this base ML score (60%) with a transparent competency-weighted rubric (40%) rather than claiming role-labeled ML accuracy, since the underlying training dataset does not include job-role labels.",
+      "createdAt": "2026-11-16T09:57:13.307Z",
+      "targetRole": "Data Scientist",
+      "baseMlProbability": 99.99,
+      "roleAlignmentScore": 95.78,
+      "readinessLevel": "High Readiness",
+      "roleSkillGaps": [
+        {
+          "skill": "Programming Skills",
+          "currentValue": 9,
+          "targetBenchmark": 7.5,
+          "unit": "/10",
+          "status": "Met"
+        },
+        {
+          "skill": "SQL & Databases",
+          "currentValue": 8,
+          "targetBenchmark": 7.5,
+          "unit": "/10",
+          "status": "Met"
+        },
+        {
+          "skill": "Core Technical Skills",
+          "currentValue": 8,
+          "targetBenchmark": 7.5,
+          "unit": "/10",
+          "status": "Met"
+        },
+        {
+          "skill": "Communication Skills",
+          "currentValue": 9,
+          "targetBenchmark": 7,
+          "unit": "/10",
+          "status": "Met"
+        },
+        {
+          "skill": "Aptitude Score",
+          "currentValue": 85,
+          "targetBenchmark": 76,
+          "unit": "%",
+          "status": "Met"
+        },
+        {
+          "skill": "Portfolio Projects",
+          "currentValue": 4,
+          "targetBenchmark": 2,
+          "unit": "",
+          "status": "Met"
+        },
+        {
+          "skill": "Internships",
+          "currentValue": 2,
+          "targetBenchmark": 1,
+          "unit": "",
+          "status": "Met"
+        },
+        {
+          "skill": "Verified CGPA",
+          "currentValue": 8.7,
+          "targetBenchmark": 7.5,
+          "unit": "/10",
+          "status": "Met"
+        }
+      ]
+    },
+    {
+      "id": "pred_d4179b4f-f9e",
+      "uid": "student_1_283a22",
+      "studentName": "Aarav Sharma",
+      "studentEmail": "aarav.sharma@student.edu",
+      "inputFeatures": {
+        "cgpa": 8.9,
+        "tenthPercentage": 91,
+        "twelfthPercentage": 88,
+        "attendancePercentage": 92,
+        "backlogs": 0,
+        "internships": 2,
+        "projects": 4,
+        "certifications": 3,
+        "programmingSkills": 9,
+        "sqlSkills": 8,
+        "technicalSkills": 9,
+        "communicationSkills": 8,
+        "aptitudeScore": 86
+      },
+      "placementProbability": 99.5,
+      "predictedStatus": "Placed",
+      "riskLevel": "Low",
+      "modelUsed": "Logistic Regression",
+      "strengths": [
+        "Strong CGPA (8.9/10)",
+        "Zero active backlogs",
+        "Strong programming proficiency",
+        "Solid SQL & database querying skills",
+        "Good core technical knowledge",
+        "Effective communication skills"
+      ],
+      "weakSkills": [],
+      "improvementSuggestions": [
+        "For Full Stack Developer, prioritize: Frontend state architecture, REST APIs, database modeling, and end-to-end projects.",
+        "Maintain consistency and focus on company-specific mock interviews."
+      ],
+      "disclaimer": "Trained on 450 synthetically generated student records modeled on academic heuristics. Predictions are probabilistic decision-support estimates and do not guarantee real-world hiring outcomes. Role-specific employability (Full Stack Developer) combines this base ML score (60%) with a transparent competency-weighted rubric (40%) rather than claiming role-labeled ML accuracy, since the underlying training dataset does not include job-role labels.",
+      "createdAt": "2026-11-16T15:57:16.270Z",
+      "targetRole": "Full Stack Developer",
+      "baseMlProbability": 99.99,
+      "roleAlignmentScore": 99,
+      "readinessLevel": "High Readiness",
+      "roleSkillGaps": [
+        {
+          "skill": "Programming Skills",
+          "currentValue": 9,
+          "targetBenchmark": 7.5,
+          "unit": "/10",
+          "status": "Met"
+        },
+        {
+          "skill": "SQL & Databases",
+          "currentValue": 8,
+          "targetBenchmark": 7,
+          "unit": "/10",
+          "status": "Met"
+        },
+        {
+          "skill": "Core Technical Skills",
+          "currentValue": 9,
+          "targetBenchmark": 7.5,
+          "unit": "/10",
+          "status": "Met"
+        },
+        {
+          "skill": "Communication Skills",
+          "currentValue": 8,
+          "targetBenchmark": 6.5,
+          "unit": "/10",
+          "status": "Met"
+        },
+        {
+          "skill": "Aptitude Score",
+          "currentValue": 86,
+          "targetBenchmark": 65,
+          "unit": "%",
+          "status": "Met"
+        },
+        {
+          "skill": "Portfolio Projects",
+          "currentValue": 4,
+          "targetBenchmark": 3,
+          "unit": "",
+          "status": "Met"
+        },
+        {
+          "skill": "Internships",
+          "currentValue": 2,
+          "targetBenchmark": 1,
+          "unit": "",
+          "status": "Met"
+        },
+        {
+          "skill": "Verified CGPA",
+          "currentValue": 8.9,
+          "targetBenchmark": 6.8,
+          "unit": "/10",
+          "status": "Met"
+        }
+      ]
+    }
+  ],
+  "recommendations": {
+    "student_1_283a22": {
+      "uid": "student_1_283a22",
+      "items": [],
+      "strengths": [
+        "Programming Skills",
+        "SQL & Databases",
+        "Core Technical Skills",
+        "Communication Skills",
+        "Aptitude & Problem Solving",
+        "Internship Experience",
+        "Project Portfolio"
+      ],
+      "weakAreas": [],
+      "careerTracks": [
+        {
+          "role": "Full-Stack / Software Developer",
+          "fit": "High Fit",
+          "rationale": "Strong programming, core technical skills, and practical project execution."
+        },
+        {
+          "role": "Data Analyst / Business Intelligence Engineer",
+          "fit": "High Fit",
+          "rationale": "Strong SQL querying and quantitative reasoning abilities."
+        },
+        {
+          "role": "Associate Product / Technical Consultant",
+          "fit": "Good Fit",
+          "rationale": "Effective communication paired with solid technical understanding."
+        }
+      ],
+      "updatedAt": "2026-11-16T15:57:16.272Z"
+    },
+    "student_2_5e6664": {
+      "uid": "student_2_5e6664",
+      "items": [],
+      "strengths": [
+        "Programming Skills",
+        "SQL & Databases",
+        "Core Technical Skills",
+        "Communication Skills",
+        "Aptitude & Problem Solving",
+        "Internship Experience",
+        "Project Portfolio"
+      ],
+      "weakAreas": [],
+      "careerTracks": [
+        {
+          "role": "Full-Stack / Software Developer",
+          "fit": "High Fit",
+          "rationale": "Strong programming, core technical skills, and practical project execution."
+        },
+        {
+          "role": "Data Analyst / Business Intelligence Engineer",
+          "fit": "High Fit",
+          "rationale": "Strong SQL querying and quantitative reasoning abilities."
+        },
+        {
+          "role": "Associate Product / Technical Consultant",
+          "fit": "Good Fit",
+          "rationale": "Effective communication paired with solid technical understanding."
+        }
+      ],
+      "updatedAt": "2026-11-16T15:57:13.306Z"
+    },
+    "student_3_edc01a": {
+      "uid": "student_3_edc01a",
+      "items": [
+        {
+          "category": "Programming",
+          "priority": "High",
+          "title": "Structured Programming & DSA Practice",
+          "reason": "Your programming rating is 4/10.",
+          "actionPlan": "Complete daily coding problems on Arrays, Strings, Recursion, Trees, and Graphs in Python, Java, or C++."
+        },
+        {
+          "category": "Database & SQL",
+          "priority": "High",
+          "title": "SQL Querying & Database Design Mastery",
+          "reason": "Your SQL rating is 4/10.",
+          "actionPlan": "Practice complex JOINs, GROUP BY, subqueries, indexing, and normalization on PostgreSQL or MySQL."
+        },
+        {
+          "category": "Core Technical",
+          "priority": "High",
+          "title": "Core CS & Software Engineering Fundamentals",
+          "reason": "Your technical rating is 5/10.",
+          "actionPlan": "Revise OOP principles, DBMS, Operating Systems, Computer Networks, and REST API development."
+        },
+        {
+          "category": "Soft Skills",
+          "priority": "Medium",
+          "title": "Mock Interviews & Technical Communication",
+          "reason": "Your communication rating is 5/10.",
+          "actionPlan": "Practice STAR-method behavioral answers, mock HR interviews, and explaining project architecture clearly."
+        },
+        {
+          "category": "Aptitude",
+          "priority": "High",
+          "title": "Timed Quantitative & Logical Aptitude Drills",
+          "reason": "Your aptitude score is 48%.",
+          "actionPlan": "Attempt 30-minute daily timed tests covering Probability, Permutations, Time-Work, and Logical Reasoning."
+        },
+        {
+          "category": "Experience",
+          "priority": "High",
+          "title": "Apply for Internships & Industry Apprenticeships",
+          "reason": "You currently have 0 recorded internships.",
+          "actionPlan": "Target 6–8 week software or analyst internships and build a tailored resume highlighting live projects."
+        },
+        {
+          "category": "Portfolio",
+          "priority": "Medium",
+          "title": "Build End-to-End Portfolio Projects",
+          "reason": "You currently have 1 project(s) listed.",
+          "actionPlan": "Develop at least 2 deployed full-stack or data-driven projects with clean READMEs and unit tests on GitHub."
+        },
+        {
+          "category": "Academics",
+          "priority": "Critical",
+          "title": "Clear Pending Academic Backlogs",
+          "reason": "You have 2 backlog(s), which restricts many campus recruiters.",
+          "actionPlan": "Prioritize clearing supplementary exams immediately to restore full placement eligibility."
+        },
+        {
+          "category": "Eligibility",
+          "priority": "Medium",
+          "title": "Improve Class & Lab Attendance",
+          "reason": "Attendance is 70%, below the standard 75% threshold.",
+          "actionPlan": "Maintain regular attendance to satisfy institutional placement eligibility."
+        },
+        {
+          "category": "Certifications",
+          "priority": "Low",
+          "title": "Earn a Recognized Technical Certification",
+          "reason": "No verified certifications recorded yet.",
+          "actionPlan": "Consider Cloud Practitioner, Python/Java, or Data Analytics certification."
+        },
+        {
+          "category": "Academics",
+          "priority": "Medium",
+          "title": "Boost Semester CGPA Above 7.0",
+          "reason": "Current CGPA is 6.2.",
+          "actionPlan": "Target higher scores in upcoming core papers and lab evaluations."
+        }
+      ],
+      "strengths": [],
+      "weakAreas": [
+        "Programming Skills",
+        "SQL Skills",
+        "Technical Skills",
+        "Communication Skills",
+        "Aptitude Score",
+        "Industry Internships",
+        "Practical Projects",
+        "Academic Backlogs",
+        "Attendance"
+      ],
+      "careerTracks": [
+        {
+          "role": "Software Trainee / Junior Developer (Skill-Building Track)",
+          "fit": "Developing",
+          "rationale": "Complete the high-priority skill recommendations above to unlock Software Developer and Analyst roles."
+        }
+      ],
+      "updatedAt": "2026-11-16T15:57:13.306Z"
+    },
+    "student_4_20113e": {
+      "uid": "student_4_20113e",
+      "items": [],
+      "strengths": [
+        "Programming Skills",
+        "SQL & Databases",
+        "Core Technical Skills",
+        "Communication Skills",
+        "Aptitude & Problem Solving",
+        "Internship Experience",
+        "Project Portfolio"
+      ],
+      "weakAreas": [],
+      "careerTracks": [
+        {
+          "role": "Full-Stack / Software Developer",
+          "fit": "High Fit",
+          "rationale": "Strong programming, core technical skills, and practical project execution."
+        },
+        {
+          "role": "Data Analyst / Business Intelligence Engineer",
+          "fit": "High Fit",
+          "rationale": "Strong SQL querying and quantitative reasoning abilities."
+        },
+        {
+          "role": "Associate Product / Technical Consultant",
+          "fit": "Good Fit",
+          "rationale": "Effective communication paired with solid technical understanding."
+        }
+      ],
+      "updatedAt": "2026-11-16T15:57:13.306Z"
+    },
+    "student_5_cc7cd6": {
+      "uid": "student_5_cc7cd6",
+      "items": [],
+      "strengths": [
+        "Programming Skills",
+        "SQL & Databases",
+        "Core Technical Skills",
+        "Communication Skills",
+        "Aptitude & Problem Solving",
+        "Internship Experience",
+        "Project Portfolio"
+      ],
+      "weakAreas": [],
+      "careerTracks": [
+        {
+          "role": "Full-Stack / Software Developer",
+          "fit": "High Fit",
+          "rationale": "Strong programming, core technical skills, and practical project execution."
+        }
+      ],
+      "updatedAt": "2026-11-16T15:57:13.306Z"
+    },
+    "student_6_20af58": {
+      "uid": "student_6_20af58",
+      "items": [],
+      "strengths": [
+        "Programming Skills",
+        "SQL & Databases",
+        "Core Technical Skills",
+        "Communication Skills",
+        "Aptitude & Problem Solving",
+        "Internship Experience",
+        "Project Portfolio"
+      ],
+      "weakAreas": [],
+      "careerTracks": [
+        {
+          "role": "Full-Stack / Software Developer",
+          "fit": "High Fit",
+          "rationale": "Strong programming, core technical skills, and practical project execution."
+        },
+        {
+          "role": "Data Analyst / Business Intelligence Engineer",
+          "fit": "High Fit",
+          "rationale": "Strong SQL querying and quantitative reasoning abilities."
+        },
+        {
+          "role": "Associate Product / Technical Consultant",
+          "fit": "Good Fit",
+          "rationale": "Effective communication paired with solid technical understanding."
+        }
+      ],
+      "updatedAt": "2026-11-16T15:57:13.306Z"
+    },
+    "student_7_fa93aa": {
+      "uid": "student_7_fa93aa",
+      "items": [
+        {
+          "category": "Database & SQL",
+          "priority": "High",
+          "title": "SQL Querying & Database Design Mastery",
+          "reason": "Your SQL rating is 5/10.",
+          "actionPlan": "Practice complex JOINs, GROUP BY, subqueries, indexing, and normalization on PostgreSQL or MySQL."
+        },
+        {
+          "category": "Soft Skills",
+          "priority": "Medium",
+          "title": "Mock Interviews & Technical Communication",
+          "reason": "Your communication rating is 5/10.",
+          "actionPlan": "Practice STAR-method behavioral answers, mock HR interviews, and explaining project architecture clearly."
+        },
+        {
+          "category": "Aptitude",
+          "priority": "High",
+          "title": "Timed Quantitative & Logical Aptitude Drills",
+          "reason": "Your aptitude score is 56%.",
+          "actionPlan": "Attempt 30-minute daily timed tests covering Probability, Permutations, Time-Work, and Logical Reasoning."
+        },
+        {
+          "category": "Experience",
+          "priority": "High",
+          "title": "Apply for Internships & Industry Apprenticeships",
+          "reason": "You currently have 0 recorded internships.",
+          "actionPlan": "Target 6–8 week software or analyst internships and build a tailored resume highlighting live projects."
+        },
+        {
+          "category": "Academics",
+          "priority": "Critical",
+          "title": "Clear Pending Academic Backlogs",
+          "reason": "You have 1 backlog(s), which restricts many campus recruiters.",
+          "actionPlan": "Prioritize clearing supplementary exams immediately to restore full placement eligibility."
+        },
+        {
+          "category": "Academics",
+          "priority": "Medium",
+          "title": "Boost Semester CGPA Above 7.0",
+          "reason": "Current CGPA is 6.7.",
+          "actionPlan": "Target higher scores in upcoming core papers and lab evaluations."
+        }
+      ],
+      "strengths": [
+        "Programming Skills",
+        "Core Technical Skills",
+        "Project Portfolio"
+      ],
+      "weakAreas": [
+        "SQL Skills",
+        "Communication Skills",
+        "Aptitude Score",
+        "Industry Internships",
+        "Academic Backlogs"
+      ],
+      "careerTracks": [
+        {
+          "role": "Software Trainee / Junior Developer (Skill-Building Track)",
+          "fit": "Developing",
+          "rationale": "Complete the high-priority skill recommendations above to unlock Software Developer and Analyst roles."
+        }
+      ],
+      "updatedAt": "2026-11-16T15:57:13.306Z"
+    },
+    "student_8_036479": {
+      "uid": "student_8_036479",
+      "items": [],
+      "strengths": [
+        "Programming Skills",
+        "SQL & Databases",
+        "Core Technical Skills",
+        "Communication Skills",
+        "Aptitude & Problem Solving",
+        "Internship Experience",
+        "Project Portfolio"
+      ],
+      "weakAreas": [],
+      "careerTracks": [
+        {
+          "role": "Full-Stack / Software Developer",
+          "fit": "High Fit",
+          "rationale": "Strong programming, core technical skills, and practical project execution."
+        },
+        {
+          "role": "Data Analyst / Business Intelligence Engineer",
+          "fit": "High Fit",
+          "rationale": "Strong SQL querying and quantitative reasoning abilities."
+        },
+        {
+          "role": "Associate Product / Technical Consultant",
+          "fit": "Good Fit",
+          "rationale": "Effective communication paired with solid technical understanding."
+        }
+      ],
+      "updatedAt": "2026-11-16T15:57:13.306Z"
+    },
+    "student_9_35919c": {
+      "uid": "student_9_35919c",
+      "items": [
+        {
+          "category": "Programming",
+          "priority": "High",
+          "title": "Structured Programming & DSA Practice",
+          "reason": "Your programming rating is 4/10.",
+          "actionPlan": "Complete daily coding problems on Arrays, Strings, Recursion, Trees, and Graphs in Python, Java, or C++."
+        },
+        {
+          "category": "Database & SQL",
+          "priority": "High",
+          "title": "SQL Querying & Database Design Mastery",
+          "reason": "Your SQL rating is 3/10.",
+          "actionPlan": "Practice complex JOINs, GROUP BY, subqueries, indexing, and normalization on PostgreSQL or MySQL."
+        },
+        {
+          "category": "Core Technical",
+          "priority": "High",
+          "title": "Core CS & Software Engineering Fundamentals",
+          "reason": "Your technical rating is 4/10.",
+          "actionPlan": "Revise OOP principles, DBMS, Operating Systems, Computer Networks, and REST API development."
+        },
+        {
+          "category": "Soft Skills",
+          "priority": "Medium",
+          "title": "Mock Interviews & Technical Communication",
+          "reason": "Your communication rating is 5/10.",
+          "actionPlan": "Practice STAR-method behavioral answers, mock HR interviews, and explaining project architecture clearly."
+        },
+        {
+          "category": "Aptitude",
+          "priority": "High",
+          "title": "Timed Quantitative & Logical Aptitude Drills",
+          "reason": "Your aptitude score is 42%.",
+          "actionPlan": "Attempt 30-minute daily timed tests covering Probability, Permutations, Time-Work, and Logical Reasoning."
+        },
+        {
+          "category": "Experience",
+          "priority": "High",
+          "title": "Apply for Internships & Industry Apprenticeships",
+          "reason": "You currently have 0 recorded internships.",
+          "actionPlan": "Target 6–8 week software or analyst internships and build a tailored resume highlighting live projects."
+        },
+        {
+          "category": "Portfolio",
+          "priority": "Medium",
+          "title": "Build End-to-End Portfolio Projects",
+          "reason": "You currently have 1 project(s) listed.",
+          "actionPlan": "Develop at least 2 deployed full-stack or data-driven projects with clean READMEs and unit tests on GitHub."
+        },
+        {
+          "category": "Academics",
+          "priority": "Critical",
+          "title": "Clear Pending Academic Backlogs",
+          "reason": "You have 3 backlog(s), which restricts many campus recruiters.",
+          "actionPlan": "Prioritize clearing supplementary exams immediately to restore full placement eligibility."
+        },
+        {
+          "category": "Eligibility",
+          "priority": "Medium",
+          "title": "Improve Class & Lab Attendance",
+          "reason": "Attendance is 66%, below the standard 75% threshold.",
+          "actionPlan": "Maintain regular attendance to satisfy institutional placement eligibility."
+        },
+        {
+          "category": "Certifications",
+          "priority": "Low",
+          "title": "Earn a Recognized Technical Certification",
+          "reason": "No verified certifications recorded yet.",
+          "actionPlan": "Consider Cloud Practitioner, Python/Java, or Data Analytics certification."
+        },
+        {
+          "category": "Academics",
+          "priority": "Medium",
+          "title": "Boost Semester CGPA Above 7.0",
+          "reason": "Current CGPA is 5.8.",
+          "actionPlan": "Target higher scores in upcoming core papers and lab evaluations."
+        }
+      ],
+      "strengths": [],
+      "weakAreas": [
+        "Programming Skills",
+        "SQL Skills",
+        "Technical Skills",
+        "Communication Skills",
+        "Aptitude Score",
+        "Industry Internships",
+        "Practical Projects",
+        "Academic Backlogs",
+        "Attendance"
+      ],
+      "careerTracks": [
+        {
+          "role": "Software Trainee / Junior Developer (Skill-Building Track)",
+          "fit": "Developing",
+          "rationale": "Complete the high-priority skill recommendations above to unlock Software Developer and Analyst roles."
+        }
+      ],
+      "updatedAt": "2026-11-16T15:57:13.306Z"
+    },
+    "student_10_278da6": {
+      "uid": "student_10_278da6",
+      "items": [],
+      "strengths": [
+        "Programming Skills",
+        "SQL & Databases",
+        "Core Technical Skills",
+        "Communication Skills",
+        "Aptitude & Problem Solving",
+        "Internship Experience",
+        "Project Portfolio"
+      ],
+      "weakAreas": [],
+      "careerTracks": [
+        {
+          "role": "Full-Stack / Software Developer",
+          "fit": "High Fit",
+          "rationale": "Strong programming, core technical skills, and practical project execution."
+        },
+        {
+          "role": "Data Analyst / Business Intelligence Engineer",
+          "fit": "High Fit",
+          "rationale": "Strong SQL querying and quantitative reasoning abilities."
+        },
+        {
+          "role": "Associate Product / Technical Consultant",
+          "fit": "Good Fit",
+          "rationale": "Effective communication paired with solid technical understanding."
+        }
+      ],
+      "updatedAt": "2026-11-16T15:57:13.307Z"
+    },
+    "student_11_7af57d": {
+      "uid": "student_11_7af57d",
+      "items": [
+        {
+          "category": "Experience",
+          "priority": "High",
+          "title": "Apply for Internships & Industry Apprenticeships",
+          "reason": "You currently have 0 recorded internships.",
+          "actionPlan": "Target 6–8 week software or analyst internships and build a tailored resume highlighting live projects."
+        }
+      ],
+      "strengths": [
+        "Programming Skills",
+        "SQL & Databases",
+        "Core Technical Skills",
+        "Communication Skills",
+        "Aptitude & Problem Solving",
+        "Project Portfolio"
+      ],
+      "weakAreas": [
+        "Industry Internships"
+      ],
+      "careerTracks": [
+        {
+          "role": "Software Trainee / Junior Developer (Skill-Building Track)",
+          "fit": "Developing",
+          "rationale": "Complete the high-priority skill recommendations above to unlock Software Developer and Analyst roles."
+        }
+      ],
+      "updatedAt": "2026-11-16T15:57:13.307Z"
+    },
+    "student_12_e55fe1": {
+      "uid": "student_12_e55fe1",
+      "items": [],
+      "strengths": [
+        "Programming Skills",
+        "SQL & Databases",
+        "Core Technical Skills",
+        "Communication Skills",
+        "Aptitude & Problem Solving",
+        "Internship Experience",
+        "Project Portfolio"
+      ],
+      "weakAreas": [],
+      "careerTracks": [
+        {
+          "role": "Full-Stack / Software Developer",
+          "fit": "High Fit",
+          "rationale": "Strong programming, core technical skills, and practical project execution."
+        },
+        {
+          "role": "Data Analyst / Business Intelligence Engineer",
+          "fit": "High Fit",
+          "rationale": "Strong SQL querying and quantitative reasoning abilities."
+        },
+        {
+          "role": "Associate Product / Technical Consultant",
+          "fit": "Good Fit",
+          "rationale": "Effective communication paired with solid technical understanding."
+        }
+      ],
+      "updatedAt": "2026-11-16T15:57:13.307Z"
+    },
+    "student_13_cf8391": {
+      "uid": "student_13_cf8391",
+      "items": [
+        {
+          "category": "Programming",
+          "priority": "High",
+          "title": "Structured Programming & DSA Practice",
+          "reason": "Your programming rating is 5/10.",
+          "actionPlan": "Complete daily coding problems on Arrays, Strings, Recursion, Trees, and Graphs in Python, Java, or C++."
+        },
+        {
+          "category": "Database & SQL",
+          "priority": "High",
+          "title": "SQL Querying & Database Design Mastery",
+          "reason": "Your SQL rating is 5/10.",
+          "actionPlan": "Practice complex JOINs, GROUP BY, subqueries, indexing, and normalization on PostgreSQL or MySQL."
+        },
+        {
+          "category": "Core Technical",
+          "priority": "High",
+          "title": "Core CS & Software Engineering Fundamentals",
+          "reason": "Your technical rating is 5/10.",
+          "actionPlan": "Revise OOP principles, DBMS, Operating Systems, Computer Networks, and REST API development."
+        },
+        {
+          "category": "Aptitude",
+          "priority": "High",
+          "title": "Timed Quantitative & Logical Aptitude Drills",
+          "reason": "Your aptitude score is 54%.",
+          "actionPlan": "Attempt 30-minute daily timed tests covering Probability, Permutations, Time-Work, and Logical Reasoning."
+        },
+        {
+          "category": "Experience",
+          "priority": "High",
+          "title": "Apply for Internships & Industry Apprenticeships",
+          "reason": "You currently have 0 recorded internships.",
+          "actionPlan": "Target 6–8 week software or analyst internships and build a tailored resume highlighting live projects."
+        },
+        {
+          "category": "Portfolio",
+          "priority": "Medium",
+          "title": "Build End-to-End Portfolio Projects",
+          "reason": "You currently have 1 project(s) listed.",
+          "actionPlan": "Develop at least 2 deployed full-stack or data-driven projects with clean READMEs and unit tests on GitHub."
+        },
+        {
+          "category": "Academics",
+          "priority": "Critical",
+          "title": "Clear Pending Academic Backlogs",
+          "reason": "You have 1 backlog(s), which restricts many campus recruiters.",
+          "actionPlan": "Prioritize clearing supplementary exams immediately to restore full placement eligibility."
+        },
+        {
+          "category": "Eligibility",
+          "priority": "Medium",
+          "title": "Improve Class & Lab Attendance",
+          "reason": "Attendance is 74%, below the standard 75% threshold.",
+          "actionPlan": "Maintain regular attendance to satisfy institutional placement eligibility."
+        },
+        {
+          "category": "Academics",
+          "priority": "Medium",
+          "title": "Boost Semester CGPA Above 7.0",
+          "reason": "Current CGPA is 6.5.",
+          "actionPlan": "Target higher scores in upcoming core papers and lab evaluations."
+        }
+      ],
+      "strengths": [
+        "Communication Skills"
+      ],
+      "weakAreas": [
+        "Programming Skills",
+        "SQL Skills",
+        "Technical Skills",
+        "Aptitude Score",
+        "Industry Internships",
+        "Practical Projects",
+        "Academic Backlogs",
+        "Attendance"
+      ],
+      "careerTracks": [
+        {
+          "role": "Software Trainee / Junior Developer (Skill-Building Track)",
+          "fit": "Developing",
+          "rationale": "Complete the high-priority skill recommendations above to unlock Software Developer and Analyst roles."
+        }
+      ],
+      "updatedAt": "2026-11-16T15:57:13.307Z"
+    },
+    "student_14_f165e2": {
+      "uid": "student_14_f165e2",
+      "items": [],
+      "strengths": [
+        "Programming Skills",
+        "SQL & Databases",
+        "Core Technical Skills",
+        "Communication Skills",
+        "Aptitude & Problem Solving",
+        "Internship Experience",
+        "Project Portfolio"
+      ],
+      "weakAreas": [],
+      "careerTracks": [
+        {
+          "role": "Full-Stack / Software Developer",
+          "fit": "High Fit",
+          "rationale": "Strong programming, core technical skills, and practical project execution."
+        },
+        {
+          "role": "Data Analyst / Business Intelligence Engineer",
+          "fit": "High Fit",
+          "rationale": "Strong SQL querying and quantitative reasoning abilities."
+        },
+        {
+          "role": "Associate Product / Technical Consultant",
+          "fit": "Good Fit",
+          "rationale": "Effective communication paired with solid technical understanding."
+        }
+      ],
+      "updatedAt": "2026-11-16T15:57:13.307Z"
+    },
+    "student_15_e4c960": {
+      "uid": "student_15_e4c960",
+      "items": [
+        {
+          "category": "Experience",
+          "priority": "High",
+          "title": "Apply for Internships & Industry Apprenticeships",
+          "reason": "You currently have 0 recorded internships.",
+          "actionPlan": "Target 6–8 week software or analyst internships and build a tailored resume highlighting live projects."
+        },
+        {
+          "category": "Academics",
+          "priority": "Critical",
+          "title": "Clear Pending Academic Backlogs",
+          "reason": "You have 1 backlog(s), which restricts many campus recruiters.",
+          "actionPlan": "Prioritize clearing supplementary exams immediately to restore full placement eligibility."
+        },
+        {
+          "category": "Academics",
+          "priority": "Medium",
+          "title": "Boost Semester CGPA Above 7.0",
+          "reason": "Current CGPA is 6.9.",
+          "actionPlan": "Target higher scores in upcoming core papers and lab evaluations."
+        }
+      ],
+      "strengths": [
+        "Programming Skills",
+        "SQL & Databases",
+        "Core Technical Skills",
+        "Communication Skills",
+        "Aptitude & Problem Solving",
+        "Project Portfolio"
+      ],
+      "weakAreas": [
+        "Industry Internships",
+        "Academic Backlogs"
+      ],
+      "careerTracks": [
+        {
+          "role": "Software Trainee / Junior Developer (Skill-Building Track)",
+          "fit": "Developing",
+          "rationale": "Complete the high-priority skill recommendations above to unlock Software Developer and Analyst roles."
+        }
+      ],
+      "updatedAt": "2026-11-16T15:57:13.307Z"
+    },
+    "student_16_57118c": {
+      "uid": "student_16_57118c",
+      "items": [],
+      "strengths": [
+        "Programming Skills",
+        "SQL & Databases",
+        "Core Technical Skills",
+        "Communication Skills",
+        "Aptitude & Problem Solving",
+        "Internship Experience",
+        "Project Portfolio"
+      ],
+      "weakAreas": [],
+      "careerTracks": [
+        {
+          "role": "Full-Stack / Software Developer",
+          "fit": "High Fit",
+          "rationale": "Strong programming, core technical skills, and practical project execution."
+        },
+        {
+          "role": "Data Analyst / Business Intelligence Engineer",
+          "fit": "High Fit",
+          "rationale": "Strong SQL querying and quantitative reasoning abilities."
+        },
+        {
+          "role": "Associate Product / Technical Consultant",
+          "fit": "Good Fit",
+          "rationale": "Effective communication paired with solid technical understanding."
+        }
+      ],
+      "updatedAt": "2026-11-16T15:57:13.307Z"
+    },
+    "student_17_8b726a": {
+      "uid": "student_17_8b726a",
+      "items": [
+        {
+          "category": "Programming",
+          "priority": "High",
+          "title": "Structured Programming & DSA Practice",
+          "reason": "Your programming rating is 5/10.",
+          "actionPlan": "Complete daily coding problems on Arrays, Strings, Recursion, Trees, and Graphs in Python, Java, or C++."
+        },
+        {
+          "category": "Database & SQL",
+          "priority": "High",
+          "title": "SQL Querying & Database Design Mastery",
+          "reason": "Your SQL rating is 4/10.",
+          "actionPlan": "Practice complex JOINs, GROUP BY, subqueries, indexing, and normalization on PostgreSQL or MySQL."
+        },
+        {
+          "category": "Core Technical",
+          "priority": "High",
+          "title": "Core CS & Software Engineering Fundamentals",
+          "reason": "Your technical rating is 5/10.",
+          "actionPlan": "Revise OOP principles, DBMS, Operating Systems, Computer Networks, and REST API development."
+        },
+        {
+          "category": "Soft Skills",
+          "priority": "Medium",
+          "title": "Mock Interviews & Technical Communication",
+          "reason": "Your communication rating is 4/10.",
+          "actionPlan": "Practice STAR-method behavioral answers, mock HR interviews, and explaining project architecture clearly."
+        },
+        {
+          "category": "Aptitude",
+          "priority": "High",
+          "title": "Timed Quantitative & Logical Aptitude Drills",
+          "reason": "Your aptitude score is 49%.",
+          "actionPlan": "Attempt 30-minute daily timed tests covering Probability, Permutations, Time-Work, and Logical Reasoning."
+        },
+        {
+          "category": "Experience",
+          "priority": "High",
+          "title": "Apply for Internships & Industry Apprenticeships",
+          "reason": "You currently have 0 recorded internships.",
+          "actionPlan": "Target 6–8 week software or analyst internships and build a tailored resume highlighting live projects."
+        },
+        {
+          "category": "Portfolio",
+          "priority": "Medium",
+          "title": "Build End-to-End Portfolio Projects",
+          "reason": "You currently have 1 project(s) listed.",
+          "actionPlan": "Develop at least 2 deployed full-stack or data-driven projects with clean READMEs and unit tests on GitHub."
+        },
+        {
+          "category": "Academics",
+          "priority": "Critical",
+          "title": "Clear Pending Academic Backlogs",
+          "reason": "You have 2 backlog(s), which restricts many campus recruiters.",
+          "actionPlan": "Prioritize clearing supplementary exams immediately to restore full placement eligibility."
+        },
+        {
+          "category": "Eligibility",
+          "priority": "Medium",
+          "title": "Improve Class & Lab Attendance",
+          "reason": "Attendance is 71%, below the standard 75% threshold.",
+          "actionPlan": "Maintain regular attendance to satisfy institutional placement eligibility."
+        },
+        {
+          "category": "Certifications",
+          "priority": "Low",
+          "title": "Earn a Recognized Technical Certification",
+          "reason": "No verified certifications recorded yet.",
+          "actionPlan": "Consider Cloud Practitioner, Python/Java, or Data Analytics certification."
+        },
+        {
+          "category": "Academics",
+          "priority": "Medium",
+          "title": "Boost Semester CGPA Above 7.0",
+          "reason": "Current CGPA is 6.1.",
+          "actionPlan": "Target higher scores in upcoming core papers and lab evaluations."
+        }
+      ],
+      "strengths": [],
+      "weakAreas": [
+        "Programming Skills",
+        "SQL Skills",
+        "Technical Skills",
+        "Communication Skills",
+        "Aptitude Score",
+        "Industry Internships",
+        "Practical Projects",
+        "Academic Backlogs",
+        "Attendance"
+      ],
+      "careerTracks": [
+        {
+          "role": "Software Trainee / Junior Developer (Skill-Building Track)",
+          "fit": "Developing",
+          "rationale": "Complete the high-priority skill recommendations above to unlock Software Developer and Analyst roles."
+        }
+      ],
+      "updatedAt": "2026-11-16T15:57:13.307Z"
+    },
+    "student_18_6cc958": {
+      "uid": "student_18_6cc958",
+      "items": [],
+      "strengths": [
+        "Programming Skills",
+        "SQL & Databases",
+        "Core Technical Skills",
+        "Communication Skills",
+        "Aptitude & Problem Solving",
+        "Internship Experience",
+        "Project Portfolio"
+      ],
+      "weakAreas": [],
+      "careerTracks": [
+        {
+          "role": "Full-Stack / Software Developer",
+          "fit": "High Fit",
+          "rationale": "Strong programming, core technical skills, and practical project execution."
+        },
+        {
+          "role": "Data Analyst / Business Intelligence Engineer",
+          "fit": "High Fit",
+          "rationale": "Strong SQL querying and quantitative reasoning abilities."
+        },
+        {
+          "role": "Associate Product / Technical Consultant",
+          "fit": "Good Fit",
+          "rationale": "Effective communication paired with solid technical understanding."
+        }
+      ],
+      "updatedAt": "2026-11-16T15:57:13.307Z"
+    }
+  },
+  "academicVerificationRequests": [
+    {
+      "id": "ver_seed_aarav",
+      "studentId": "student_1_283a22",
+      "studentName": "Aarav Sharma",
+      "studentEmail": "aarav.sharma@student.edu",
+      "submittedAcademic": {
+        "cgpa": 8.9,
+        "tenthPercentage": 91,
+        "twelfthPercentage": 88,
+        "attendancePercentage": 92,
+        "backlogs": 0
+      },
+      "previousApprovedAcademic": null,
+      "status": "Approved",
+      "studentNote": "Official 7th semester consolidated grade sheet submitted.",
+      "adminRemarks": "Verified against university registrar transcript.",
+      "verifiedBy": {
+        "uid": "admin_placement_officer",
+        "name": "Placement Cell Officer",
+        "email": "admin@placement.edu"
+      },
+      "submittedAt": "2026-11-25T15:36:13.431Z",
+      "verifiedAt": "2026-11-26T03:36:13.431Z"
+    },
+    {
+      "id": "ver_seed_vikram",
+      "studentId": "student_5_cc7cd6",
+      "studentName": "Vikram Patel",
+      "studentEmail": "vikram.patel@student.edu",
+      "submittedAcademic": {
+        "cgpa": 7.55,
+        "tenthPercentage": 76,
+        "twelfthPercentage": 74,
+        "attendancePercentage": 84,
+        "backlogs": 0
+      },
+      "previousApprovedAcademic": {
+        "cgpa": 7.3,
+        "tenthPercentage": 76,
+        "twelfthPercentage": 74,
+        "attendancePercentage": 82,
+        "backlogs": 0
+      },
+      "status": "Pending Admin Verification",
+      "studentNote": "Updated semester CGPA after revaluation.",
+      "submittedAt": "2026-11-27T09:36:13.431Z"
+    },
+    {
+      "id": "ver_seed_karthik",
+      "studentId": "student_7_fa93aa",
+      "studentName": "Karthik Reddy",
+      "studentEmail": "karthik.reddy@student.edu",
+      "submittedAcademic": {
+        "cgpa": 6.95,
+        "tenthPercentage": 71,
+        "twelfthPercentage": 69,
+        "attendancePercentage": 76,
+        "backlogs": 0
+      },
+      "previousApprovedAcademic": {
+        "cgpa": 6.7,
+        "tenthPercentage": 71,
+        "twelfthPercentage": 69,
+        "attendancePercentage": 76,
+        "backlogs": 1
+      },
+      "status": "Pending Admin Verification",
+      "studentNote": "Cleared supplementary backlog exam.",
+      "submittedAt": "2026-11-27T12:36:13.431Z"
+    },
+    {
+      "id": "ver_seed_rahul",
+      "studentId": "student_13_cf8391",
+      "studentName": "Rahul Chatterjee",
+      "studentEmail": "rahul.chatterjee@student.edu",
+      "submittedAcademic": {
+        "cgpa": 7.2,
+        "tenthPercentage": 70,
+        "twelfthPercentage": 67,
+        "attendancePercentage": 74,
+        "backlogs": 1
+      },
+      "previousApprovedAcademic": {
+        "cgpa": 6.5,
+        "tenthPercentage": 70,
+        "twelfthPercentage": 67,
+        "attendancePercentage": 74,
+        "backlogs": 1
+      },
+      "status": "Rejected",
+      "studentNote": "Submitted updated CGPA estimate.",
+      "adminRemarks": "Submitted CGPA (7.2) does not match official marks card (6.5). Please resubmit with official semester grade.",
+      "verifiedBy": {
+        "uid": "admin_placement_officer",
+        "name": "Placement Cell Officer",
+        "email": "admin@placement.edu"
+      },
+      "submittedAt": "2026-11-26T15:36:13.431Z",
+      "verifiedAt": "2026-11-26T21:36:13.431Z"
+    }
+  ],
+  "notifications": {},
+  "aiPreparation": {}
+}
